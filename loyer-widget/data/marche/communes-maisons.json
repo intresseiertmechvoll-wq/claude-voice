@@ -1,32 +1,32 @@
 {
  "_note": "Généré par scripts/marche-maisons.ts : comparaison par secteur, région et commune, dernier relevé.",
- "date": "2026-11-23",
- "depuis": "2025-11-22",
- "objetsTotal": 124,
- "annoncesTotal": 227,
+ "date": "2026-11-30",
+ "depuis": "2025-11-29",
+ "objetsTotal": 141,
+ "annoncesTotal": 244,
  "doublons": 103,
  "secteurs": [
   {
    "niveau": "secteur",
    "nom": "Luxembourg-Ville",
-   "objets": 31,
-   "actives": 29,
-   "disparues": 2,
+   "objets": 33,
+   "actives": 23,
+   "disparues": 10,
    "loyerMedian": 5000,
-   "m2Median": 23.88888888888889,
-   "ecart": 1.0033555762915765,
-   "ecartDisparues": null,
-   "joursDisparuesMedian": 6,
-   "partBaissePrix": 0.06451612903225806
+   "m2Median": 24.193548387096776,
+   "ecart": 0.9867669178551325,
+   "ecartDisparues": 0.9134432807022379,
+   "joursDisparuesMedian": 13,
+   "partBaissePrix": 0.09090909090909091
   },
   {
    "niveau": "secteur",
    "nom": "Couronne ouest et nord",
-   "objets": 8,
-   "actives": 6,
+   "objets": 10,
+   "actives": 8,
    "disparues": 2,
-   "loyerMedian": 3900,
-   "m2Median": 21.650641025641026,
+   "loyerMedian": 3450,
+   "m2Median": 21.75925925925926,
    "ecart": 1.0401170795557617,
    "ecartDisparues": null,
    "joursDisparuesMedian": 5.5,
@@ -35,77 +35,77 @@
   {
    "niveau": "secteur",
    "nom": "Couronne est et sud",
-   "objets": 13,
-   "actives": 11,
+   "objets": 15,
+   "actives": 13,
    "disparues": 2,
    "loyerMedian": 3700,
    "m2Median": 22.78481012658228,
    "ecart": 0.9817157104230403,
    "ecartDisparues": null,
-   "joursDisparuesMedian": 6,
+   "joursDisparuesMedian": 9.5,
    "partBaissePrix": 0
   },
   {
    "niveau": "secteur",
    "nom": "Canton de Capellen",
-   "objets": 17,
+   "objets": 21,
    "actives": 15,
-   "disparues": 2,
+   "disparues": 6,
    "loyerMedian": 3500,
-   "m2Median": 20.512820512820515,
+   "m2Median": 20,
    "ecart": 0.9464312096047179,
-   "ecartDisparues": null,
-   "joursDisparuesMedian": 5.5,
-   "partBaissePrix": 0
+   "ecartDisparues": 1.0082993530952917,
+   "joursDisparuesMedian": 12,
+   "partBaissePrix": 0.047619047619047616
   },
   {
    "niveau": "secteur",
    "nom": "Mersch et vallée de l’Alzette",
    "objets": 8,
-   "actives": 8,
-   "disparues": 0,
+   "actives": 6,
+   "disparues": 2,
    "loyerMedian": 3750,
    "m2Median": 21.885245901639344,
    "ecart": 0.9773932986634687,
    "ecartDisparues": null,
-   "joursDisparuesMedian": null,
-   "partBaissePrix": 0
+   "joursDisparuesMedian": 13,
+   "partBaissePrix": 0.125
   },
   {
    "niveau": "secteur",
    "nom": "Sud-Ouest (Differdange, Pétange)",
-   "objets": 5,
+   "objets": 7,
    "actives": 5,
-   "disparues": 0,
+   "disparues": 2,
    "loyerMedian": 3650,
    "m2Median": 16.59090909090909,
    "ecart": 0.8914905112491045,
    "ecartDisparues": null,
-   "joursDisparuesMedian": null,
+   "joursDisparuesMedian": 10,
    "partBaissePrix": 0
   },
   {
    "niveau": "secteur",
    "nom": "Esch et Belval",
-   "objets": 10,
-   "actives": 10,
-   "disparues": 0,
-   "loyerMedian": 3425,
-   "m2Median": 20.734126984126984,
-   "ecart": 0.9644748205249332,
+   "objets": 11,
+   "actives": 9,
+   "disparues": 2,
+   "loyerMedian": 3250,
+   "m2Median": 18.61111111111111,
+   "ecart": 0.9128204673446686,
    "ecartDisparues": null,
-   "joursDisparuesMedian": null,
-   "partBaissePrix": 0
+   "joursDisparuesMedian": 13,
+   "partBaissePrix": 0.18181818181818182
   },
   {
    "niveau": "secteur",
    "nom": "Sud-Est (Dudelange, Bettembourg)",
-   "objets": 5,
-   "actives": 5,
+   "objets": 6,
+   "actives": 6,
    "disparues": 0,
-   "loyerMedian": 3000,
-   "m2Median": 21.428571428571427,
-   "ecart": 0.9706967362385848,
+   "loyerMedian": 3150,
+   "m2Median": 24.464285714285715,
+   "ecart": 1.0729755683903959,
    "ecartDisparues": null,
    "joursDisparuesMedian": null,
    "partBaissePrix": 0
@@ -153,37 +153,37 @@
    "niveau": "secteur",
    "nom": "Mullerthal (Echternach)",
    "objets": 1,
-   "actives": 1,
-   "disparues": 0,
+   "actives": 0,
+   "disparues": 1,
    "loyerMedian": 2800,
    "m2Median": 20.74074074074074,
    "ecart": 1.0785576329951925,
    "ecartDisparues": null,
-   "joursDisparuesMedian": null,
+   "joursDisparuesMedian": 13,
    "partBaissePrix": 0
   },
   {
    "niveau": "secteur",
    "nom": "Nordstad (Ettelbruck, Diekirch)",
    "objets": 5,
-   "actives": 5,
-   "disparues": 0,
+   "actives": 4,
+   "disparues": 1,
    "loyerMedian": 2600,
    "m2Median": 13.861386138613861,
    "ecart": 1.0004444682330642,
    "ecartDisparues": null,
-   "joursDisparuesMedian": null,
+   "joursDisparuesMedian": 13,
    "partBaissePrix": 0
   },
   {
    "niveau": "secteur",
    "nom": "Éislek (Clervaux, Wiltz, Vianden)",
-   "objets": 6,
-   "actives": 6,
+   "objets": 8,
+   "actives": 8,
    "disparues": 0,
-   "loyerMedian": 2300,
-   "m2Median": 16.38392857142857,
-   "ecart": 0.9968033859733639,
+   "loyerMedian": 2500,
+   "m2Median": 17.238095238095237,
+   "ecart": 1.0486266886370195,
    "ecartDisparues": null,
    "joursDisparuesMedian": null,
    "partBaissePrix": 0
@@ -191,14 +191,14 @@
   {
    "niveau": "secteur",
    "nom": "Canton de Redange",
-   "objets": 5,
+   "objets": 6,
    "actives": 2,
-   "disparues": 3,
+   "disparues": 4,
    "loyerMedian": 1700,
-   "m2Median": 17.5,
+   "m2Median": 17.253401360544217,
    "ecart": 0.9407616526037321,
-   "ecartDisparues": 0.9407616526037321,
-   "joursDisparuesMedian": 5,
+   "ecartDisparues": 0.9154505718254271,
+   "joursDisparuesMedian": 5.5,
    "partBaissePrix": 0
   }
  ],
@@ -206,24 +206,24 @@
   {
    "niveau": "region",
    "nom": "Luxembourg-Ville",
-   "objets": 31,
-   "actives": 29,
-   "disparues": 2,
+   "objets": 33,
+   "actives": 23,
+   "disparues": 10,
    "loyerMedian": 5000,
-   "m2Median": 23.88888888888889,
-   "ecart": 1.0033555762915765,
-   "ecartDisparues": null,
-   "joursDisparuesMedian": 6,
-   "partBaissePrix": 0.06451612903225806
+   "m2Median": 24.193548387096776,
+   "ecart": 0.9867669178551325,
+   "ecartDisparues": 0.9134432807022379,
+   "joursDisparuesMedian": 13,
+   "partBaissePrix": 0.09090909090909091
   },
   {
    "niveau": "region",
    "nom": "Couronne de Luxembourg-Ville",
-   "objets": 21,
-   "actives": 17,
+   "objets": 25,
+   "actives": 21,
    "disparues": 4,
-   "loyerMedian": 3700,
-   "m2Median": 21.666666666666668,
+   "loyerMedian": 3600,
+   "m2Median": 21.85185185185185,
    "ecart": 0.9889777167508312,
    "ecartDisparues": 1.1348672091181018,
    "joursDisparuesMedian": 6,
@@ -232,133 +232,197 @@
   {
    "niveau": "region",
    "nom": "Ouest et Centre (Capellen, Mersch)",
-   "objets": 25,
-   "actives": 23,
-   "disparues": 2,
+   "objets": 29,
+   "actives": 21,
+   "disparues": 8,
    "loyerMedian": 3500,
-   "m2Median": 20.512820512820515,
+   "m2Median": 20,
    "ecart": 0.9628645923329613,
-   "ecartDisparues": null,
-   "joursDisparuesMedian": 5.5,
-   "partBaissePrix": 0
+   "ecartDisparues": 1.0082993530952917,
+   "joursDisparuesMedian": 12.5,
+   "partBaissePrix": 0.06896551724137931
   },
   {
    "niveau": "region",
    "nom": "Sud",
-   "objets": 20,
+   "objets": 24,
    "actives": 20,
-   "disparues": 0,
-   "loyerMedian": 3500,
-   "m2Median": 19.272222222222222,
-   "ecart": 0.9114072786326872,
-   "ecartDisparues": null,
-   "joursDisparuesMedian": null,
-   "partBaissePrix": 0
+   "disparues": 4,
+   "loyerMedian": 3425,
+   "m2Median": 18.17080378250591,
+   "ecart": 0.9043009527882915,
+   "ecartDisparues": 0.9998251885732669,
+   "joursDisparuesMedian": 13,
+   "partBaissePrix": 0.08333333333333333
   },
   {
    "niveau": "region",
    "nom": "Est",
    "objets": 11,
-   "actives": 7,
-   "disparues": 4,
+   "actives": 6,
+   "disparues": 5,
    "loyerMedian": 2950,
    "m2Median": 16.470588235294116,
    "ecart": 0.9403754912657837,
-   "ecartDisparues": 0.939171125173774,
+   "ecartDisparues": 0.9403754912657837,
    "joursDisparuesMedian": 6,
    "partBaissePrix": 0
   },
   {
    "niveau": "region",
    "nom": "Nord",
-   "objets": 16,
-   "actives": 13,
-   "disparues": 3,
-   "loyerMedian": 2300,
-   "m2Median": 17.061643835616437,
-   "ecart": 0.9677642782564213,
+   "objets": 19,
+   "actives": 14,
+   "disparues": 5,
+   "loyerMedian": 2500,
+   "m2Median": 17.123287671232877,
+   "ecart": 1.0004444682330642,
    "ecartDisparues": 0.9407616526037321,
-   "joursDisparuesMedian": 5,
+   "joursDisparuesMedian": 6,
    "partBaissePrix": 0
   }
  ],
  "pays": {
   "niveau": "pays",
   "nom": "Luxembourg",
-  "objets": 124,
-  "actives": 109,
-  "disparues": 15,
+  "objets": 141,
+  "actives": 105,
+  "disparues": 36,
   "loyerMedian": 3500,
-  "m2Median": 20.54804804804805,
-  "ecart": 0.97197509853057,
-  "ecartDisparues": 0.9403754912657837,
-  "joursDisparuesMedian": 6,
-  "partBaissePrix": 0.016129032258064516
+  "m2Median": 20.512820512820515,
+  "ecart": 0.9706967362385848,
+  "ecartDisparues": 0.9407616526037321,
+  "joursDisparuesMedian": 12,
+  "partBaissePrix": 0.04964539007092199
  },
  "communes": [
   {
    "commune": "Luxembourg",
    "secteur": "Luxembourg-Ville",
    "region": "Luxembourg-Ville",
-   "objets": 31,
-   "actives": 29,
-   "disparues": 2,
+   "objets": 33,
+   "actives": 23,
+   "disparues": 10,
    "loyerMedian": 5000,
    "reference": {
     "niveau": "commune",
     "nom": "Luxembourg",
-    "objets": 31,
-    "ecart": 1.0033555762915765
+    "objets": 33,
+    "ecart": 0.9867669178551325
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la commune : 31 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la commune : 33 maisons"
   },
   {
    "commune": "Niederanven",
    "secteur": "Couronne est et sud",
    "region": "Couronne de Luxembourg-Ville",
-   "objets": 7,
-   "actives": 5,
+   "objets": 9,
+   "actives": 7,
    "disparues": 2,
    "loyerMedian": 3950,
    "reference": {
     "niveau": "secteur",
     "nom": "Couronne est et sud",
-    "objets": 13,
+    "objets": 15,
     "ecart": 0.9817157104230403
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Couronne est et sud : 13 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Couronne est et sud : 15 maisons"
   },
   {
    "commune": "Mamer",
    "secteur": "Canton de Capellen",
    "region": "Ouest et Centre (Capellen, Mersch)",
-   "objets": 6,
-   "actives": 5,
-   "disparues": 1,
-   "loyerMedian": 3700,
+   "objets": 7,
+   "actives": 4,
+   "disparues": 3,
+   "loyerMedian": 3900,
    "reference": {
     "niveau": "secteur",
     "nom": "Canton de Capellen",
-    "objets": 17,
+    "objets": 21,
     "ecart": 0.9464312096047179
    },
-   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 17 maisons"
+   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 21 maisons"
   },
   {
-   "commune": "Esch-sur-Alzette",
-   "secteur": "Esch et Belval",
+   "commune": "Differdange",
+   "secteur": "Sud-Ouest (Differdange, Pétange)",
    "region": "Sud",
+   "objets": 5,
+   "actives": 4,
+   "disparues": 1,
+   "loyerMedian": 3650,
+   "reference": {
+    "niveau": "region",
+    "nom": "Sud",
+    "objets": 24,
+    "ecart": 0.9043009527882915
+   },
+   "verdict": "au-dessous du modèle de 10 %, mesuré sur la région Sud : 24 maisons"
+  },
+  {
+   "commune": "Dippach",
+   "secteur": "Canton de Capellen",
+   "region": "Ouest et Centre (Capellen, Mersch)",
    "objets": 4,
    "actives": 4,
    "disparues": 0,
    "loyerMedian": 3500,
    "reference": {
     "niveau": "secteur",
-    "nom": "Esch et Belval",
-    "objets": 10,
-    "ecart": 0.9644748205249332
+    "nom": "Canton de Capellen",
+    "objets": 21,
+    "ecart": 0.9464312096047179
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Esch et Belval : 10 maisons"
+   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 21 maisons"
+  },
+  {
+   "commune": "Esch-sur-Alzette",
+   "secteur": "Esch et Belval",
+   "region": "Sud",
+   "objets": 4,
+   "actives": 2,
+   "disparues": 2,
+   "loyerMedian": 3350,
+   "reference": {
+    "niveau": "secteur",
+    "nom": "Esch et Belval",
+    "objets": 11,
+    "ecart": 0.9128204673446686
+   },
+   "verdict": "au-dessous du modèle de 9 %, mesuré sur le secteur Esch et Belval : 11 maisons"
+  },
+  {
+   "commune": "Habscht",
+   "secteur": "Canton de Capellen",
+   "region": "Ouest et Centre (Capellen, Mersch)",
+   "objets": 4,
+   "actives": 3,
+   "disparues": 1,
+   "loyerMedian": 2925,
+   "reference": {
+    "niveau": "secteur",
+    "nom": "Canton de Capellen",
+    "objets": 21,
+    "ecart": 0.9464312096047179
+   },
+   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 21 maisons"
+  },
+  {
+   "commune": "Leudelange",
+   "secteur": "Esch et Belval",
+   "region": "Sud",
+   "objets": 4,
+   "actives": 4,
+   "disparues": 0,
+   "loyerMedian": 3250,
+   "reference": {
+    "niveau": "secteur",
+    "nom": "Esch et Belval",
+    "objets": 11,
+    "ecart": 0.9128204673446686
+   },
+   "verdict": "au-dessous du modèle de 9 %, mesuré sur le secteur Esch et Belval : 11 maisons"
   },
   {
    "commune": "Strassen",
@@ -369,108 +433,108 @@
    "disparues": 2,
    "loyerMedian": 3800,
    "reference": {
-    "niveau": "region",
-    "nom": "Couronne de Luxembourg-Ville",
-    "objets": 21,
-    "ecart": 0.9889777167508312
+    "niveau": "secteur",
+    "nom": "Couronne ouest et nord",
+    "objets": 10,
+    "ecart": 1.0401170795557617
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Couronne de Luxembourg-Ville : 21 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Couronne ouest et nord : 10 maisons"
   },
   {
    "commune": "Vichten",
    "secteur": "Canton de Redange",
    "region": "Nord",
    "objets": 4,
-   "actives": 1,
-   "disparues": 3,
+   "actives": 0,
+   "disparues": 4,
    "loyerMedian": 1550,
    "reference": {
     "niveau": "region",
     "nom": "Nord",
-    "objets": 16,
-    "ecart": 0.9677642782564213
+    "objets": 19,
+    "ecart": 1.0004444682330642
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 16 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 19 maisons"
   },
   {
-   "commune": "Differdange",
-   "secteur": "Sud-Ouest (Differdange, Pétange)",
-   "region": "Sud",
-   "objets": 3,
-   "actives": 3,
+   "commune": "Walferdange",
+   "secteur": "Couronne ouest et nord",
+   "region": "Couronne de Luxembourg-Ville",
+   "objets": 4,
+   "actives": 4,
    "disparues": 0,
-   "loyerMedian": 3650,
-   "reference": {
-    "niveau": "region",
-    "nom": "Sud",
-    "objets": 20,
-    "ecart": 0.9114072786326872
-   },
-   "verdict": "au-dessous du modèle de 9 %, mesuré sur la région Sud : 20 maisons"
-  },
-  {
-   "commune": "Dippach",
-   "secteur": "Canton de Capellen",
-   "region": "Ouest et Centre (Capellen, Mersch)",
-   "objets": 3,
-   "actives": 3,
-   "disparues": 0,
-   "loyerMedian": 3500,
+   "loyerMedian": 3200,
    "reference": {
     "niveau": "secteur",
-    "nom": "Canton de Capellen",
-    "objets": 17,
-    "ecart": 0.9464312096047179
+    "nom": "Couronne ouest et nord",
+    "objets": 10,
+    "ecart": 1.0401170795557617
    },
-   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 17 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Couronne ouest et nord : 10 maisons"
   },
   {
-   "commune": "Habscht",
+   "commune": "Clervaux",
+   "secteur": "Éislek (Clervaux, Wiltz, Vianden)",
+   "region": "Nord",
+   "objets": 3,
+   "actives": 3,
+   "disparues": 0,
+   "loyerMedian": 2800,
+   "reference": {
+    "niveau": "region",
+    "nom": "Nord",
+    "objets": 19,
+    "ecart": 1.0004444682330642
+   },
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 19 maisons"
+  },
+  {
+   "commune": "Kopstal",
    "secteur": "Canton de Capellen",
    "region": "Ouest et Centre (Capellen, Mersch)",
    "objets": 3,
    "actives": 2,
    "disparues": 1,
-   "loyerMedian": 3000,
+   "loyerMedian": 3800,
    "reference": {
     "niveau": "secteur",
     "nom": "Canton de Capellen",
-    "objets": 17,
+    "objets": 21,
     "ecart": 0.9464312096047179
    },
-   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 17 maisons"
-  },
-  {
-   "commune": "Leudelange",
-   "secteur": "Esch et Belval",
-   "region": "Sud",
-   "objets": 3,
-   "actives": 3,
-   "disparues": 0,
-   "loyerMedian": 3250,
-   "reference": {
-    "niveau": "secteur",
-    "nom": "Esch et Belval",
-    "objets": 10,
-    "ecart": 0.9644748205249332
-   },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Esch et Belval : 10 maisons"
+   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 21 maisons"
   },
   {
    "commune": "Mersch",
    "secteur": "Mersch et vallée de l’Alzette",
    "region": "Ouest et Centre (Capellen, Mersch)",
    "objets": 3,
-   "actives": 3,
-   "disparues": 0,
+   "actives": 2,
+   "disparues": 1,
    "loyerMedian": 4800,
    "reference": {
     "niveau": "region",
     "nom": "Ouest et Centre (Capellen, Mersch)",
-    "objets": 25,
+    "objets": 29,
     "ecart": 0.9628645923329613
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Ouest et Centre (Capellen, Mersch) : 25 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Ouest et Centre (Capellen, Mersch) : 29 maisons"
+  },
+  {
+   "commune": "Roeser",
+   "secteur": "Sud-Est (Dudelange, Bettembourg)",
+   "region": "Sud",
+   "objets": 3,
+   "actives": 3,
+   "disparues": 0,
+   "loyerMedian": 8500,
+   "reference": {
+    "niveau": "region",
+    "nom": "Sud",
+    "objets": 24,
+    "ecart": 0.9043009527882915
+   },
+   "verdict": "au-dessous du modèle de 10 %, mesuré sur la région Sud : 24 maisons"
   },
   {
    "commune": "Sandweiler",
@@ -483,26 +547,10 @@
    "reference": {
     "niveau": "secteur",
     "nom": "Couronne est et sud",
-    "objets": 13,
+    "objets": 15,
     "ecart": 0.9817157104230403
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Couronne est et sud : 13 maisons"
-  },
-  {
-   "commune": "Clervaux",
-   "secteur": "Éislek (Clervaux, Wiltz, Vianden)",
-   "region": "Nord",
-   "objets": 2,
-   "actives": 2,
-   "disparues": 0,
-   "loyerMedian": 2500,
-   "reference": {
-    "niveau": "region",
-    "nom": "Nord",
-    "objets": 16,
-    "ecart": 0.9677642782564213
-   },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 16 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Couronne est et sud : 15 maisons"
   },
   {
    "commune": "Dalheim",
@@ -531,10 +579,10 @@
    "reference": {
     "niveau": "region",
     "nom": "Sud",
-    "objets": 20,
-    "ecart": 0.9114072786326872
+    "objets": 24,
+    "ecart": 0.9043009527882915
    },
-   "verdict": "au-dessous du modèle de 9 %, mesuré sur la région Sud : 20 maisons"
+   "verdict": "au-dessous du modèle de 10 %, mesuré sur la région Sud : 24 maisons"
   },
   {
    "commune": "Hesperange",
@@ -547,10 +595,10 @@
    "reference": {
     "niveau": "secteur",
     "nom": "Couronne est et sud",
-    "objets": 13,
+    "objets": 15,
     "ecart": 0.9817157104230403
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Couronne est et sud : 13 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Couronne est et sud : 15 maisons"
   },
   {
    "commune": "Kiischpelt",
@@ -563,26 +611,10 @@
    "reference": {
     "niveau": "region",
     "nom": "Nord",
-    "objets": 16,
-    "ecart": 0.9677642782564213
+    "objets": 19,
+    "ecart": 1.0004444682330642
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 16 maisons"
-  },
-  {
-   "commune": "Kopstal",
-   "secteur": "Canton de Capellen",
-   "region": "Ouest et Centre (Capellen, Mersch)",
-   "objets": 2,
-   "actives": 2,
-   "disparues": 0,
-   "loyerMedian": 4800,
-   "reference": {
-    "niveau": "secteur",
-    "nom": "Canton de Capellen",
-    "objets": 17,
-    "ecart": 0.9464312096047179
-   },
-   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 17 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 19 maisons"
   },
   {
    "commune": "Mertert",
@@ -611,26 +643,10 @@
    "reference": {
     "niveau": "region",
     "nom": "Nord",
-    "objets": 16,
-    "ecart": 0.9677642782564213
+    "objets": 19,
+    "ecart": 1.0004444682330642
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 16 maisons"
-  },
-  {
-   "commune": "Roeser",
-   "secteur": "Sud-Est (Dudelange, Bettembourg)",
-   "region": "Sud",
-   "objets": 2,
-   "actives": 2,
-   "disparues": 0,
-   "loyerMedian": 8750,
-   "reference": {
-    "niveau": "region",
-    "nom": "Sud",
-    "objets": 20,
-    "ecart": 0.9114072786326872
-   },
-   "verdict": "au-dessous du modèle de 9 %, mesuré sur la région Sud : 20 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 19 maisons"
   },
   {
    "commune": "Schengen",
@@ -649,28 +665,12 @@
    "verdict": "au-dessous du modèle de 6 %, mesuré sur la région Est : 11 maisons"
   },
   {
-   "commune": "Walferdange",
-   "secteur": "Couronne ouest et nord",
-   "region": "Couronne de Luxembourg-Ville",
-   "objets": 2,
-   "actives": 2,
-   "disparues": 0,
-   "loyerMedian": 3175,
-   "reference": {
-    "niveau": "region",
-    "nom": "Couronne de Luxembourg-Ville",
-    "objets": 21,
-    "ecart": 0.9889777167508312
-   },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Couronne de Luxembourg-Ville : 21 maisons"
-  },
-  {
    "commune": "Bech",
    "secteur": "Mullerthal (Echternach)",
    "region": "Est",
    "objets": 1,
-   "actives": 1,
-   "disparues": 0,
+   "actives": 0,
+   "disparues": 1,
    "loyerMedian": 2800,
    "reference": {
     "niveau": "region",
@@ -689,12 +689,12 @@
    "disparues": 0,
    "loyerMedian": 5000,
    "reference": {
-    "niveau": "region",
-    "nom": "Couronne de Luxembourg-Ville",
-    "objets": 21,
-    "ecart": 0.9889777167508312
+    "niveau": "secteur",
+    "nom": "Couronne ouest et nord",
+    "objets": 10,
+    "ecart": 1.0401170795557617
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Couronne de Luxembourg-Ville : 21 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Couronne ouest et nord : 10 maisons"
   },
   {
    "commune": "Bettembourg",
@@ -707,10 +707,10 @@
    "reference": {
     "niveau": "region",
     "nom": "Sud",
-    "objets": 20,
-    "ecart": 0.9114072786326872
+    "objets": 24,
+    "ecart": 0.9043009527882915
    },
-   "verdict": "au-dessous du modèle de 9 %, mesuré sur la région Sud : 20 maisons"
+   "verdict": "au-dessous du modèle de 10 %, mesuré sur la région Sud : 24 maisons"
   },
   {
    "commune": "Betzdorf",
@@ -739,26 +739,26 @@
    "reference": {
     "niveau": "region",
     "nom": "Nord",
-    "objets": 16,
-    "ecart": 0.9677642782564213
+    "objets": 19,
+    "ecart": 1.0004444682330642
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 16 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 19 maisons"
   },
   {
    "commune": "Ettelbruck",
    "secteur": "Nordstad (Ettelbruck, Diekirch)",
    "region": "Nord",
    "objets": 1,
-   "actives": 1,
-   "disparues": 0,
+   "actives": 0,
+   "disparues": 1,
    "loyerMedian": 2800,
    "reference": {
     "niveau": "region",
     "nom": "Nord",
-    "objets": 16,
-    "ecart": 0.9677642782564213
+    "objets": 19,
+    "ecart": 1.0004444682330642
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 16 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 19 maisons"
   },
   {
    "commune": "Fischbach",
@@ -767,14 +767,14 @@
    "objets": 1,
    "actives": 1,
    "disparues": 0,
-   "loyerMedian": 4500,
+   "loyerMedian": 4250,
    "reference": {
     "niveau": "region",
     "nom": "Ouest et Centre (Capellen, Mersch)",
-    "objets": 25,
+    "objets": 29,
     "ecart": 0.9628645923329613
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Ouest et Centre (Capellen, Mersch) : 25 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Ouest et Centre (Capellen, Mersch) : 29 maisons"
   },
   {
    "commune": "Grevenmacher",
@@ -803,10 +803,10 @@
    "reference": {
     "niveau": "region",
     "nom": "Nord",
-    "objets": 16,
-    "ecart": 0.9677642782564213
+    "objets": 19,
+    "ecart": 1.0004444682330642
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 16 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 19 maisons"
   },
   {
    "commune": "Helperknapp",
@@ -819,10 +819,10 @@
    "reference": {
     "niveau": "region",
     "nom": "Ouest et Centre (Capellen, Mersch)",
-    "objets": 25,
+    "objets": 29,
     "ecart": 0.9628645923329613
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Ouest et Centre (Capellen, Mersch) : 25 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Ouest et Centre (Capellen, Mersch) : 29 maisons"
   },
   {
    "commune": "Junglinster",
@@ -851,10 +851,10 @@
    "reference": {
     "niveau": "region",
     "nom": "Sud",
-    "objets": 20,
-    "ecart": 0.9114072786326872
+    "objets": 24,
+    "ecart": 0.9043009527882915
    },
-   "verdict": "au-dessous du modèle de 9 %, mesuré sur la région Sud : 20 maisons"
+   "verdict": "au-dessous du modèle de 10 %, mesuré sur la région Sud : 24 maisons"
   },
   {
    "commune": "Kehlen",
@@ -867,10 +867,10 @@
    "reference": {
     "niveau": "secteur",
     "nom": "Canton de Capellen",
-    "objets": 17,
+    "objets": 21,
     "ecart": 0.9464312096047179
    },
-   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 17 maisons"
+   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 21 maisons"
   },
   {
    "commune": "Koerich",
@@ -883,10 +883,10 @@
    "reference": {
     "niveau": "secteur",
     "nom": "Canton de Capellen",
-    "objets": 17,
+    "objets": 21,
     "ecart": 0.9464312096047179
    },
-   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 17 maisons"
+   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 21 maisons"
   },
   {
    "commune": "Larochette",
@@ -899,26 +899,26 @@
    "reference": {
     "niveau": "region",
     "nom": "Ouest et Centre (Capellen, Mersch)",
-    "objets": 25,
+    "objets": 29,
     "ecart": 0.9628645923329613
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Ouest et Centre (Capellen, Mersch) : 25 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Ouest et Centre (Capellen, Mersch) : 29 maisons"
   },
   {
    "commune": "Lintgen",
    "secteur": "Mersch et vallée de l’Alzette",
    "region": "Ouest et Centre (Capellen, Mersch)",
    "objets": 1,
-   "actives": 1,
-   "disparues": 0,
+   "actives": 0,
+   "disparues": 1,
    "loyerMedian": 3200,
    "reference": {
     "niveau": "region",
     "nom": "Ouest et Centre (Capellen, Mersch)",
-    "objets": 25,
+    "objets": 29,
     "ecart": 0.9628645923329613
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Ouest et Centre (Capellen, Mersch) : 25 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Ouest et Centre (Capellen, Mersch) : 29 maisons"
   },
   {
    "commune": "Lorentzweiler",
@@ -931,10 +931,10 @@
    "reference": {
     "niveau": "region",
     "nom": "Ouest et Centre (Capellen, Mersch)",
-    "objets": 25,
+    "objets": 29,
     "ecart": 0.9628645923329613
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Ouest et Centre (Capellen, Mersch) : 25 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Ouest et Centre (Capellen, Mersch) : 29 maisons"
   },
   {
    "commune": "Mondercange",
@@ -947,10 +947,10 @@
    "reference": {
     "niveau": "secteur",
     "nom": "Esch et Belval",
-    "objets": 10,
-    "ecart": 0.9644748205249332
+    "objets": 11,
+    "ecart": 0.9128204673446686
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Esch et Belval : 10 maisons"
+   "verdict": "au-dessous du modèle de 9 %, mesuré sur le secteur Esch et Belval : 11 maisons"
   },
   {
    "commune": "Parc Hosingen",
@@ -963,26 +963,26 @@
    "reference": {
     "niveau": "region",
     "nom": "Nord",
-    "objets": 16,
-    "ecart": 0.9677642782564213
+    "objets": 19,
+    "ecart": 1.0004444682330642
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 16 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 19 maisons"
   },
   {
    "commune": "Pétange",
    "secteur": "Sud-Ouest (Differdange, Pétange)",
    "region": "Sud",
    "objets": 1,
-   "actives": 1,
-   "disparues": 0,
+   "actives": 0,
+   "disparues": 1,
    "loyerMedian": 3500,
    "reference": {
     "niveau": "region",
     "nom": "Sud",
-    "objets": 20,
-    "ecart": 0.9114072786326872
+    "objets": 24,
+    "ecart": 0.9043009527882915
    },
-   "verdict": "au-dessous du modèle de 9 %, mesuré sur la région Sud : 20 maisons"
+   "verdict": "au-dessous du modèle de 10 %, mesuré sur la région Sud : 24 maisons"
   },
   {
    "commune": "Reckange-sur-Mess",
@@ -995,10 +995,10 @@
    "reference": {
     "niveau": "secteur",
     "nom": "Esch et Belval",
-    "objets": 10,
-    "ecart": 0.9644748205249332
+    "objets": 11,
+    "ecart": 0.9128204673446686
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Esch et Belval : 10 maisons"
+   "verdict": "au-dessous du modèle de 9 %, mesuré sur le secteur Esch et Belval : 11 maisons"
   },
   {
    "commune": "Remich",
@@ -1027,10 +1027,10 @@
    "reference": {
     "niveau": "secteur",
     "nom": "Esch et Belval",
-    "objets": 10,
-    "ecart": 0.9644748205249332
+    "objets": 11,
+    "ecart": 0.9128204673446686
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Esch et Belval : 10 maisons"
+   "verdict": "au-dessous du modèle de 9 %, mesuré sur le secteur Esch et Belval : 11 maisons"
   },
   {
    "commune": "Schieren",
@@ -1043,26 +1043,26 @@
    "reference": {
     "niveau": "region",
     "nom": "Nord",
-    "objets": 16,
-    "ecart": 0.9677642782564213
+    "objets": 19,
+    "ecart": 1.0004444682330642
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 16 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 19 maisons"
   },
   {
    "commune": "Steinfort",
    "secteur": "Canton de Capellen",
    "region": "Ouest et Centre (Capellen, Mersch)",
    "objets": 1,
-   "actives": 1,
-   "disparues": 0,
+   "actives": 0,
+   "disparues": 1,
    "loyerMedian": 3200,
    "reference": {
     "niveau": "secteur",
     "nom": "Canton de Capellen",
-    "objets": 17,
+    "objets": 21,
     "ecart": 0.9464312096047179
    },
-   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 17 maisons"
+   "verdict": "au-dessous du modèle de 5 %, mesuré sur le secteur Canton de Capellen : 21 maisons"
   },
   {
    "commune": "Steinsel",
@@ -1073,12 +1073,28 @@
    "disparues": 0,
    "loyerMedian": 4500,
    "reference": {
-    "niveau": "region",
-    "nom": "Couronne de Luxembourg-Ville",
-    "objets": 21,
-    "ecart": 0.9889777167508312
+    "niveau": "secteur",
+    "nom": "Couronne ouest et nord",
+    "objets": 10,
+    "ecart": 1.0401170795557617
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Couronne de Luxembourg-Ville : 21 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Couronne ouest et nord : 10 maisons"
+  },
+  {
+   "commune": "Useldange",
+   "secteur": "Canton de Redange",
+   "region": "Nord",
+   "objets": 1,
+   "actives": 1,
+   "disparues": 0,
+   "loyerMedian": 2500,
+   "reference": {
+    "niveau": "region",
+    "nom": "Nord",
+    "objets": 19,
+    "ecart": 1.0004444682330642
+   },
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 19 maisons"
   },
   {
    "commune": "Weiler-la-Tour",
@@ -1091,10 +1107,26 @@
    "reference": {
     "niveau": "secteur",
     "nom": "Couronne est et sud",
-    "objets": 13,
+    "objets": 15,
     "ecart": 0.9817157104230403
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Couronne est et sud : 13 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur le secteur Couronne est et sud : 15 maisons"
+  },
+  {
+   "commune": "Wiltz",
+   "secteur": "Éislek (Clervaux, Wiltz, Vianden)",
+   "region": "Nord",
+   "objets": 1,
+   "actives": 1,
+   "disparues": 0,
+   "loyerMedian": 2600,
+   "reference": {
+    "niveau": "region",
+    "nom": "Nord",
+    "objets": 19,
+    "ecart": 1.0004444682330642
+   },
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 19 maisons"
   },
   {
    "commune": "Winseler",
@@ -1107,10 +1139,10 @@
    "reference": {
     "niveau": "region",
     "nom": "Nord",
-    "objets": 16,
-    "ecart": 0.9677642782564213
+    "objets": 19,
+    "ecart": 1.0004444682330642
    },
-   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 16 maisons"
+   "verdict": "conforme au modèle (± 5 %), mesuré sur la région Nord : 19 maisons"
   }
  ]
 }

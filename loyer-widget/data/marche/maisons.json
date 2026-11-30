@@ -36,6 +36,18 @@
    "nouvelles": 36,
    "disparues": 26,
    "avertissements": []
+  },
+  {
+   "date": "2026-11-30",
+   "lues": {
+    "athome": 485,
+    "immotop": 79,
+    "wortimmo": 53
+   },
+   "luxembourg": 207,
+   "nouvelles": 19,
+   "disparues": 37,
+   "avertissements": []
   }
  ],
  "fiches": {
@@ -56,8 +68,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -104,8 +116,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -154,8 +166,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -176,8 +188,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -200,8 +212,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -226,8 +238,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -248,8 +260,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -272,8 +284,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -296,8 +308,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -346,8 +358,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -370,8 +382,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -392,8 +404,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -416,8 +428,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -440,8 +452,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -466,8 +478,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -488,11 +500,11 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-17",
-   "nb_releves": 1,
-   "statut": "disparue",
-   "disparue_le": "2026-11-23",
-   "reapparue": false,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": true,
    "exclusion": null
   },
   "athome:9313559": {
@@ -512,8 +524,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -533,11 +545,15 @@
     {
      "date": "2026-11-17",
      "loyer": 5400
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 4900
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -560,8 +576,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -584,8 +600,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -632,8 +648,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -660,8 +676,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -686,8 +702,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -708,8 +724,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -732,8 +748,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -756,8 +772,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -780,8 +796,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -806,8 +822,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -828,8 +844,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -852,8 +868,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -878,8 +894,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -900,8 +916,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -924,8 +940,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -948,8 +964,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -972,8 +988,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1020,8 +1036,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1046,8 +1062,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -1068,8 +1084,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1092,8 +1108,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1116,8 +1132,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1140,8 +1156,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1164,8 +1180,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1188,8 +1204,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1212,8 +1228,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1240,8 +1256,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1264,8 +1280,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1288,8 +1304,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1312,8 +1328,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1336,8 +1352,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1360,8 +1376,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1384,8 +1400,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1410,8 +1426,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -1434,8 +1450,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -1456,8 +1472,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1477,11 +1493,15 @@
     {
      "date": "2026-11-17",
      "loyer": 730
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 500
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1501,11 +1521,15 @@
     {
      "date": "2026-11-17",
      "loyer": 3500
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 3200
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1528,8 +1552,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1554,8 +1578,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": "moins de 10 €/m² (à vérifier)"
   },
@@ -1576,8 +1600,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1602,8 +1626,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -1624,8 +1648,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1648,8 +1672,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1696,8 +1720,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1722,8 +1746,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -1746,8 +1770,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -1768,8 +1792,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1792,8 +1816,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1816,8 +1840,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1840,8 +1864,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1864,8 +1888,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1888,8 +1912,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1914,8 +1938,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -1936,8 +1960,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -1984,8 +2008,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2056,8 +2080,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2077,11 +2101,15 @@
     {
      "date": "2026-11-17",
      "loyer": 4500
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 4250
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2106,8 +2134,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -2125,11 +2153,15 @@
     {
      "date": "2026-11-17",
      "loyer": 3250
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 3300
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2154,8 +2186,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -2250,8 +2282,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -2272,8 +2304,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2293,11 +2325,15 @@
     {
      "date": "2026-11-17",
      "loyer": 3950
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 4100
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2320,8 +2356,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2365,11 +2401,15 @@
     {
      "date": "2026-11-17",
      "loyer": 6200
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 6400
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2394,8 +2434,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -2440,8 +2480,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2461,11 +2501,15 @@
     {
      "date": "2026-11-17",
      "loyer": 4800
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 4900
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2488,8 +2532,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2512,8 +2556,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2536,8 +2580,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2557,11 +2601,15 @@
     {
      "date": "2026-11-17",
      "loyer": 2800
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 3000
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2584,8 +2632,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2605,11 +2653,15 @@
     {
      "date": "2026-11-17",
      "loyer": 3650
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 3800
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2632,8 +2684,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2656,8 +2708,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2680,8 +2732,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2704,8 +2756,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2730,8 +2782,8 @@
    "premier_vu": "2026-11-17",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -2752,8 +2804,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2776,8 +2828,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2801,11 +2853,15 @@
     {
      "date": "2026-11-23",
      "loyer": 3750
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 3950
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2828,8 +2884,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2852,8 +2908,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2880,8 +2936,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2904,8 +2960,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2928,8 +2984,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2952,8 +3008,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2976,8 +3032,8 @@
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -2997,11 +3053,15 @@
     {
      "date": "2026-11-17",
      "loyer": 2950
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 3500
     }
    ],
    "premier_vu": "2026-11-17",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3026,8 +3086,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -3050,8 +3110,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -3072,8 +3132,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3096,8 +3156,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3120,8 +3180,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3168,8 +3228,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3192,8 +3252,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3216,8 +3276,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3240,8 +3300,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3264,8 +3324,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3290,8 +3350,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -3312,8 +3372,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3362,8 +3422,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -3384,8 +3444,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3410,8 +3470,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -3432,8 +3492,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3460,8 +3520,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3484,8 +3544,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3508,8 +3568,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3532,8 +3592,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3556,8 +3616,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3580,8 +3640,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3604,8 +3664,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3628,8 +3688,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3652,8 +3712,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3676,8 +3736,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3700,8 +3760,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3724,8 +3784,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3745,11 +3805,15 @@
     {
      "date": "2026-11-18",
      "loyer": 4500
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 4250
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3772,8 +3836,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3796,8 +3860,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3820,8 +3884,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3844,8 +3908,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3870,8 +3934,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -3894,8 +3958,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -3918,8 +3982,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -3940,8 +4004,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3964,8 +4028,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -3988,8 +4052,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4012,8 +4076,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4036,8 +4100,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4060,8 +4124,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4084,8 +4148,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4132,8 +4196,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4180,8 +4244,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4204,8 +4268,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4228,8 +4292,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4252,8 +4316,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4276,8 +4340,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4300,8 +4364,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4324,8 +4388,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4348,8 +4412,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4372,8 +4436,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4398,8 +4462,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -4420,8 +4484,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4446,8 +4510,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -4468,8 +4532,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4516,8 +4580,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4542,8 +4606,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": "sans surface"
   },
@@ -4564,8 +4628,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4590,8 +4654,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -4612,8 +4676,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4636,8 +4700,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4708,8 +4772,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4732,8 +4796,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4753,11 +4817,15 @@
     {
      "date": "2026-11-18",
      "loyer": 3000
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 2900
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4804,8 +4872,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4876,8 +4944,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4924,8 +4992,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4948,8 +5016,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4972,8 +5040,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -4996,8 +5064,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5020,8 +5088,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5044,8 +5112,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5070,8 +5138,8 @@
    "premier_vu": "2026-11-18",
    "dernier_vu": "2026-11-23",
    "nb_releves": 2,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -5089,11 +5157,15 @@
     {
      "date": "2026-11-18",
      "loyer": 5400
+    },
+    {
+     "date": "2026-11-30",
+     "loyer": 4900
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5116,8 +5188,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5140,8 +5212,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5164,8 +5236,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5188,8 +5260,8 @@
     }
    ],
    "premier_vu": "2026-11-18",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 2,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 3,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5212,8 +5284,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5236,8 +5308,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5260,8 +5332,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5284,8 +5356,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5308,8 +5380,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5332,8 +5404,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5356,8 +5428,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5380,8 +5452,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5395,7 +5467,7 @@
    "localite": "Luxembourg-Belair",
    "commune": "Luxembourg",
    "type": "detached-house",
-   "surface": 320,
+   "surface": 236,
    "chambres": 5,
    "prix": [
     {
@@ -5404,8 +5476,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5428,8 +5500,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5452,8 +5524,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5476,8 +5548,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5500,8 +5572,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5524,8 +5596,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5548,8 +5620,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5572,8 +5644,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5596,8 +5668,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5620,8 +5692,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5644,8 +5716,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5670,8 +5742,8 @@
    "premier_vu": "2026-11-23",
    "dernier_vu": "2026-11-23",
    "nb_releves": 1,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -5692,8 +5764,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5707,7 +5779,7 @@
    "localite": "Luxembourg",
    "commune": "Luxembourg",
    "type": "Maison individuelle",
-   "surface": 300,
+   "surface": 236,
    "chambres": 5,
    "prix": [
     {
@@ -5716,8 +5788,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5740,8 +5812,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5764,8 +5836,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5788,8 +5860,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5814,8 +5886,8 @@
    "premier_vu": "2026-11-23",
    "dernier_vu": "2026-11-23",
    "nb_releves": 1,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -5836,8 +5908,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5860,8 +5932,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5884,8 +5956,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5908,8 +5980,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5932,8 +6004,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5956,8 +6028,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -5982,8 +6054,8 @@
    "premier_vu": "2026-11-23",
    "dernier_vu": "2026-11-23",
    "nb_releves": 1,
-   "statut": "active",
-   "disparue_le": null,
+   "statut": "disparue",
+   "disparue_le": "2026-11-30",
    "reapparue": false,
    "exclusion": null
   },
@@ -6004,8 +6076,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -6028,8 +6100,8 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
-   "nb_releves": 1,
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
    "statut": "active",
    "disparue_le": null,
    "reapparue": false,
@@ -6052,7 +6124,463 @@
     }
    ],
    "premier_vu": "2026-11-23",
-   "dernier_vu": "2026-11-23",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 2,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "athome:9464330": {
+   "cle": "athome:9464330",
+   "source": "athome",
+   "id": "9464330",
+   "url": "https://www.athome.lu/location/maison/mamer/id-9464330.html",
+   "localite": "Mamer",
+   "commune": "Mamer",
+   "type": "house",
+   "surface": 350,
+   "chambres": 3,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 5500
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "athome:9459161": {
+   "cle": "athome:9459161",
+   "source": "athome",
+   "id": "9459161",
+   "url": "https://www.athome.lu/location/maison/bridel/id-9459161.html",
+   "localite": "Bridel",
+   "commune": "Kopstal",
+   "type": "house",
+   "surface": 140,
+   "chambres": 4,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 3500
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "athome:9460366": {
+   "cle": "athome:9460366",
+   "source": "athome",
+   "id": "9460366",
+   "url": "https://www.athome.lu/location/maison/senningerberg/id-9460366.html",
+   "localite": "Senningerberg",
+   "commune": "Niederanven",
+   "type": "semi-detached-house",
+   "surface": 200,
+   "chambres": 4,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 3500
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "athome:9460686": {
+   "cle": "athome:9460686",
+   "source": "athome",
+   "id": "9460686",
+   "url": "https://www.athome.lu/location/maison/helmsange/id-9460686.html",
+   "localite": "Helmsange",
+   "commune": "Walferdange",
+   "type": "terraced",
+   "surface": 127,
+   "chambres": 3,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 3000
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "athome:9464580": {
+   "cle": "athome:9464580",
+   "source": "athome",
+   "id": "9464580",
+   "url": "https://www.athome.lu/location/maison/septfontaines/id-9464580.html",
+   "localite": "Septfontaines",
+   "commune": "Habscht",
+   "type": "terraced",
+   "surface": 130,
+   "chambres": 2,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 2500
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "athome:9454161": {
+   "cle": "athome:9454161",
+   "source": "athome",
+   "id": "9454161",
+   "url": "https://www.athome.lu/location/maison/luxembourg/id-9454161.html",
+   "localite": "Luxembourg-Limpertsberg",
+   "commune": "Luxembourg",
+   "type": "detached-house",
+   "surface": 200,
+   "chambres": 6,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 4500
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "athome:9453584": {
+   "cle": "athome:9453584",
+   "source": "athome",
+   "id": "9453584",
+   "url": "https://www.athome.lu/location/maison/redange/id-9453584.html",
+   "localite": "Redange",
+   "commune": "Redange-sur-Attert",
+   "type": "detached-house",
+   "surface": 371,
+   "chambres": 4,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 2600
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": "moins de 10 €/m² (à vérifier)"
+  },
+  "athome:9458596": {
+   "cle": "athome:9458596",
+   "source": "athome",
+   "id": "9458596",
+   "url": "https://www.athome.lu/location/maison/luxembourg/id-9458596.html",
+   "localite": "Luxembourg-Merl",
+   "commune": "Luxembourg",
+   "type": "villa",
+   "surface": 14,
+   "chambres": 7,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 1160
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": "surface < 30 m² (garage ou erreur)"
+  },
+  "immotop:2125987": {
+   "cle": "immotop:2125987",
+   "source": "immotop",
+   "id": "2125987",
+   "url": "https://www.immotop.lu/annonces/2125987/",
+   "localite": "Luxembourg",
+   "commune": "Luxembourg",
+   "type": "Maison individuelle",
+   "surface": 200,
+   "chambres": 6,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 4500
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "immotop:2129677": {
+   "cle": "immotop:2129677",
+   "source": "immotop",
+   "id": "2129677",
+   "url": "https://www.immotop.lu/annonces/2129677/",
+   "localite": "Kopstal",
+   "commune": "Kopstal",
+   "type": "Maison individuelle",
+   "surface": 140,
+   "chambres": 4,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 3500
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "immotop:2131077": {
+   "cle": "immotop:2131077",
+   "source": "immotop",
+   "id": "2131077",
+   "url": "https://www.immotop.lu/annonces/2131077/",
+   "localite": "Mamer",
+   "commune": "Mamer",
+   "type": "Maison individuelle",
+   "surface": 350,
+   "chambres": 3,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 5500
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "immotop:2130165": {
+   "cle": "immotop:2130165",
+   "source": "immotop",
+   "id": "2130165",
+   "url": "https://www.immotop.lu/annonces/2130165/",
+   "localite": "Leudelange",
+   "commune": "Leudelange",
+   "type": "Maison individuelle",
+   "surface": 200,
+   "chambres": 4,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 3250
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "immotop:1651999": {
+   "cle": "immotop:1651999",
+   "source": "immotop",
+   "id": "1651999",
+   "url": "https://www.immotop.lu/annonces/1651999/",
+   "localite": "Wiltz",
+   "commune": "Wiltz",
+   "type": "Maison individuelle",
+   "surface": 150,
+   "chambres": 4,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 2600
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "wortimmo:595939": {
+   "cle": "wortimmo:595939",
+   "source": "wortimmo",
+   "id": "595939",
+   "url": "https://www.wortimmo.lu/fr/location-maison-ouest-bettange-sur-mess-id_595939",
+   "localite": "Bettange-sur-Mess",
+   "commune": "Dippach",
+   "type": "Maison",
+   "surface": 260,
+   "chambres": 3,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 3500
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "wortimmo:595841": {
+   "cle": "wortimmo:595841",
+   "source": "wortimmo",
+   "id": "595841",
+   "url": "https://www.wortimmo.lu/fr/location-maison-ouest-bridel-id_595841",
+   "localite": "Bridel",
+   "commune": "Kopstal",
+   "type": "Maison",
+   "surface": 140,
+   "chambres": 4,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 3500
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "wortimmo:595805": {
+   "cle": "wortimmo:595805",
+   "source": "wortimmo",
+   "id": "595805",
+   "url": "https://www.wortimmo.lu/fr/location-maison-sud-differdange-id_595805",
+   "localite": "Differdange",
+   "commune": "Differdange",
+   "type": "Maison",
+   "surface": 230,
+   "chambres": 4,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 3650
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "wortimmo:595172": {
+   "cle": "wortimmo:595172",
+   "source": "wortimmo",
+   "id": "595172",
+   "url": "https://www.wortimmo.lu/fr/location-maison-ouest-useldange-id_595172",
+   "localite": "Useldange",
+   "commune": "Useldange",
+   "type": "Maison",
+   "surface": 147,
+   "chambres": 4,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 2500
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "wortimmo:594607": {
+   "cle": "wortimmo:594607",
+   "source": "wortimmo",
+   "id": "594607",
+   "url": "https://www.wortimmo.lu/fr/location-maison-centre-crauthem-id_594607",
+   "localite": "Crauthem",
+   "commune": "Roeser",
+   "type": "Maison",
+   "surface": 120,
+   "chambres": 3,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 3300
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
+   "nb_releves": 1,
+   "statut": "active",
+   "disparue_le": null,
+   "reapparue": false,
+   "exclusion": null
+  },
+  "wortimmo:594541": {
+   "cle": "wortimmo:594541",
+   "source": "wortimmo",
+   "id": "594541",
+   "url": "https://www.wortimmo.lu/fr/location-maison-centre-luxembourg-limpertsberg-id_594541",
+   "localite": "Luxembourg-Limpertsberg",
+   "commune": "Luxembourg",
+   "type": "Maison",
+   "surface": 200,
+   "chambres": 6,
+   "prix": [
+    {
+     "date": "2026-11-30",
+     "loyer": 4500
+    }
+   ],
+   "premier_vu": "2026-11-30",
+   "dernier_vu": "2026-11-30",
    "nb_releves": 1,
    "statut": "active",
    "disparue_le": null,
