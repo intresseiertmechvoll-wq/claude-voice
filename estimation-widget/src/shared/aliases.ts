@@ -16,7 +16,8 @@ export const ALIASES: Record<string, string> = {
   // Sud (canton d'Esch)
   Düdelingen: 'Dudelange', Diddeleng: 'Dudelange', Budersberg: 'Dudelange', Burange: 'Dudelange',
   Bettemburg: 'Bettembourg', Beetebuerg: 'Bettembourg', Noertzange: 'Bettembourg', Huncherange: 'Bettembourg', Fennange: 'Bettembourg', Abweiler: 'Bettembourg',
-  'Esch an der Alzette': 'Esch-sur-Alzette', 'Esch/Alzette': 'Esch-sur-Alzette', 'Esch-Uelzecht': 'Esch-sur-Alzette', Esch: 'Esch-sur-Alzette',
+  'Esch an der Alzette': 'Esch-sur-Alzette', 'Esch/Alzette': 'Esch-sur-Alzette', 'Esch-Uelzecht': 'Esch-sur-Alzette',
+  // Pas d'alias « Esch » seul : ambigu (Esch-sur-Alzette / Esch-sur-Sûre), le visiteur choisit dans la liste
   Differdingen: 'Differdange', Déifferdeng: 'Differdange', Oberkorn: 'Differdange', Niederkorn: 'Differdange', Lasauvage: 'Differdange', Fousbann: 'Differdange',
   Petingen: 'Pétange', Péiteng: 'Pétange', Rodange: 'Pétange', Lamadelaine: 'Pétange',
   Rümelingen: 'Rumelange', Rëmeleng: 'Rumelange',

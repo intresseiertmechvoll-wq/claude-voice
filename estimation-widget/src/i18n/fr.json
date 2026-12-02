@@ -9,8 +9,7 @@
     "badges": {
       "free": "Gratuit",
       "commitment": "Sans engagement",
-      "official": "Données publiques",
-      "instant": "Résultat immédiat"
+      "official": "Données publiques"
     },
     "language": "Langue",
     "titleAd": {
@@ -185,7 +184,7 @@
       "moyen": "Moyen",
       "bon": "Bon",
       "neuf": "Neuf",
-      "inconnu": "?"
+      "inconnu": "Je ne sais pas"
     },
     "posteUnknownLabel": "Je ne sais pas",
     "caveHint": "Privative",
@@ -206,7 +205,7 @@
     "communePlaceholder": "ex. Dudelange",
     "numeroPlaceholder": "621 483 920",
     "communeNoData": "Pas de prix en ligne pour ce type de bien à {commune}. Vous pouvez continuer pour demander une estimation à Jason.",
-    "numeroWhy": "Uniquement pour vous recontacter au sujet de votre bien.",
+    "numeroWhy": "Mobile ou fixe, si vous préférez un appel. Sinon je réponds par e-mail.",
     "emailTypo": "Vouliez-vous dire",
     "terrainAres": "En ares ? {a} a = {m2} m². Indiquez la surface en m².",
     "objectifHelp": "Le résultat estime un prix de vente, même si votre projet est de louer.",
@@ -215,7 +214,11 @@
     "rueSuggestions": "Adresses proposées : {n}",
     "rueFound": "Adresse trouvée sur la carte officielle.",
     "geoTerrain": "Cadastre : {m2} m² (parcelle {parcelle}). Modifiable si le terrain comprend plusieurs parcelles.",
-    "geoMaisonType": "Détecté d’après le plan cadastral, à vérifier."
+    "geoMaisonType": "Détecté d’après le plan cadastral, à vérifier.",
+    "telephoneOptional": "facultatif",
+    "callMe": "Vous préférez appeler ?",
+    "allGoodUndo": "Annuler",
+    "terrainAresUse": "Utiliser {m2} m²"
   },
   "errors": {
     "required": "Ce champ est obligatoire.",
@@ -225,7 +228,7 @@
     "email_temp": "Les adresses e-mail temporaires ne sont pas acceptées. Indiquez une adresse que vous consultez.",
     "email_domain": "Ce domaine d’e-mail n’existe pas. Vérifiez l’adresse.",
     "phone": "Ce numéro n’est pas valide. Exemple : 621 483 920.",
-    "phone_fake": "Ce numéro semble incomplet ou fictif. Jason vous rappellera à ce numéro.",
+    "phone_fake": "Ce numéro semble incomplet. Vérifiez-le.",
     "rgpd": "Merci de cocher cette case pour voir votre estimation.",
     "commune": "Choisissez une commune dans la liste.",
     "summary": "Merci de corriger les champs signalés.",
@@ -241,7 +244,7 @@
     "low": "Estimation basse",
     "lowText": "",
     "market": "Valeur de marché",
-    "marketText": "Prix de biens comparables dans votre commune",
+    "marketText": "Calculé à partir des prix publics de votre commune",
     "high": "Estimation haute",
     "highText": "",
     "indicativeTitle": "Estimation indicative",
@@ -332,7 +335,8 @@
     "garages": "{n} garage(s)",
     "parkings": "{n} parking(s)",
     "terrasse": "extérieur {n} m²",
-    "allGood": "Gros postes : tous en bon état"
+    "allGood": "Gros postes : tous en bon état",
+    "garage1": "1 garage"
   },
   "agent": {
     "title": "Je m’occupe de votre demande",
@@ -341,7 +345,7 @@
   "trust": {
     "free": "Gratuit et sans engagement",
     "data": "Vos données ne sont envoyées qu’à ImmoBuild Kohn",
-    "cookies": "Pas de cookie, pas de publicité",
+    "cookies": "Sans cookie publicitaire, mesure anonyme",
     "line": "Gratuit · sans engagement · sans cookie",
     "where": "Vos réponses et vos coordonnées sont envoyées par e-mail à ImmoBuild Kohn pour que Jason puisse vous recontacter au sujet de ce bien.",
     "purpose": "Ces coordonnées sont demandées avant l’affichage de la fourchette.",
@@ -404,7 +408,7 @@
   },
   "whatif": {
     "title": "Et si… ?",
-    "text": "Testez l’effet de travaux sur le prix. Votre estimation de départ reste la même. Je reçois vos essais pour en parler avec vous.",
+    "text": "Testez l’effet de travaux sur le prix. Votre estimation de départ reste la même.",
     "energy": "Classe énergétique après travaux",
     "etat": "État général",
     "works": "Travaux",
@@ -433,12 +437,14 @@
     "surface": "La surface habitable comprend les pièces à vivre, les salles d’eau et les circulations intérieures, comme les couloirs.",
     "step4": "L’Observatoire publie aussi des prix au m² pour les appartements en retirant la valeur des garages, parkings extérieurs et caves.",
     "step5": "Les statistiques des loyers annoncés indiquent ce que les bailleurs demandent avant la négociation.",
-    "surfaceTitle": "Que compte la surface habitable ?"
+    "surfaceTitle": "Que compte la surface habitable ?",
+    "step1Maison": "Pour les maisons, l’Observatoire de l’Habitat publie chaque trimestre des prix annoncés par commune, calculés sur les annonces des douze mois précédents.",
+    "step4Maison": "Les prix annoncés sont les prix demandés par le vendeur à la mise en vente, avant toute négociation. Ce ne sont pas les prix réellement payés."
   },
   "coach": {
-    "start": "Bonjour, je suis Jason. Quelques questions, puis votre fourchette de prix.",
+    "start": "Bonjour, je suis Jason. Quelques questions, vos coordonnées, puis votre fourchette de prix.",
     "step2": "Une surface approximative me suffit pour commencer.",
-    "step3": "Un doute sur un poste ? Mettez « ? », on en parlera ensemble.",
+    "step3": "Un doute sur un poste ? Mettez « Je ne sais pas », on en parlera ensemble.",
     "step4": "Garage, cave, terrasse : ces petits plus pèsent aussi dans le prix.",
     "step5": "Votre projet m’aide à vous rappeler au bon moment.",
     "step6": "Votre numéro sert uniquement à parler de votre bien. Promis.",
@@ -448,7 +454,7 @@
     "energieGood": "Classe {c} : un vrai atout aujourd’hui.",
     "energieBad": "Classe {c}, noté. Des travaux pourraient changer la donne.",
     "energieUnknown": "Pas de passeport sous la main ? Je continue sans.",
-    "allGood": "J’ai mis « Bon » partout. Ajustez ce qui ne correspond pas.",
+    "allGood": "J’ai mis « Bon » là où rien n’était choisi. Ajustez ce qui ne correspond pas.",
     "bad": "Merci, c’est utile de le savoir dès maintenant.",
     "garage": "Un garage ? Super, ça compte dans le prix.",
     "jardin": "Un jardin privatif ? Très bien, j’en tiens compte.",

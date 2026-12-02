@@ -23,7 +23,12 @@ export interface Ctx {
   geo?: { found?: string; terrain?: string; maisonType?: string };
   /** arrivée par une annonce Google / Meta : case facultative « mesure des annonces » à l'étape 6 */
   adPlatforms?: Platform[];
+  /** numéro de Jason (config.phone), affiché sous le téléphone facultatif de l'étape 6 */
+  phone?: string;
 }
+
+/** « 1 garage » / « 2 garages » */
+const garagesText = (t: T, n: unknown) => t(Number(n) === 1 ? 'recap.garage1' : 'recap.garages', { n: String(n) });
 
 export const STEP_ICONS = ['epingle', 'regle', 'outils', 'garage', 'drapeau', 'personne'];
 const POSTE_ICONS: Record<string, string> = { chassis: 'chassis', chauffage: 'chauffage', electricite: 'electricite', cuisine: 'cuisine', sanitaires: 'sanitaires', toiture: 'toiture' };
@@ -142,13 +147,15 @@ function stepper(ctx: Ctx, name: string, label: string, lim: { min: number; max:
 function slider(ctx: Ctx, name: string, label: string, sliderLabel: string, o: { min: number; max: number; step: number; help?: string; ico?: string; optional?: boolean; note?: string }): string {
   const raw = String(ctx.v[name] ?? '');
   const n = Number(raw.replace(',', '.'));
-  const pos = raw !== '' && Number.isFinite(n) ? Math.min(o.max, Math.max(o.min, n)) : o.min;
+  // Champ vide : curseur neutre (sans pastille), il ne montre pas une valeur qui n'a pas été donnée
+  const empty = raw.trim() === '' || !Number.isFinite(n);
+  const pos = empty ? o.min : Math.min(o.max, Math.max(o.min, n));
   return `<div class="field slider-field${hasErr(ctx, name)}" data-field="${name}">
   <label for="${name}"><span>${labelText(ctx, label, o.optional)}</span></label>
   ${o.help ? `<p class="help" id="${name}-help">${esc(o.help)}</p>` : ''}
   <div class="slider-row">
     <div class="input-wrap has-suffix slider-number"><input type="text" id="${name}" name="${name}" value="${esc(raw)}" inputmode="decimal" autocomplete="off" maxlength="6" aria-required="true"${invalid(ctx, name)}${describedBy(ctx, name, !!o.help, o.note ? `${name}-geo` : '')}><span class="suffix" aria-hidden="true">m²</span></div>
-    <input type="range" class="range" data-sync="${name}" min="${o.min}" max="${o.max}" step="${o.step}" value="${pos}" aria-label="${esc(sliderLabel)}">
+    <input type="range" class="range${empty ? ' is-empty' : ''}" data-sync="${name}" min="${o.min}" max="${o.max}" step="${o.step}" value="${pos}" aria-label="${esc(sliderLabel)}">
   </div>
   ${o.note ? geoNote(name, o.note) : ''}
   ${errorMessage(ctx, name)}
@@ -181,7 +188,7 @@ export function recapItems(t: T, v: Values): { step: number; icon: string; text:
   if (has('energie') && v.energie !== 'inconnu') items.push({ step: 2, icon: 'feuille', text: t('recap.energie', { c: String(v.energie) }) });
   if (has('annee')) items.push({ step: 2, icon: 'calendrier', text: t('recap.annee', { n: String(v.annee) }) });
   if (v.type === 'maison' && has('terrain')) items.push({ step: 2, icon: 'jardin', text: t('recap.terrain', { n: String(v.terrain) }) });
-  if (Number(v.garages) > 0) items.push({ step: 4, icon: 'garage', text: t('recap.garages', { n: String(v.garages) }) });
+  if (Number(v.garages) > 0) items.push({ step: 4, icon: 'garage', text: garagesText(t, v.garages) });
   if (Number(v.parkings) > 0) items.push({ step: 4, icon: 'parking', text: t('recap.parkings', { n: String(v.parkings) }) });
   if (Number(String(v.terrasse ?? '0').replace(',', '.')) > 0) items.push({ step: 4, icon: 'terrasse', text: t('recap.terrasse', { n: String(v.terrasse) }) });
   return items;
@@ -202,12 +209,13 @@ function recapCard(ctx: Ctx): string {
     t(`fields.etatOptions.${v.etat}`),
     v.energie !== 'inconnu' && t('recap.energie', { c: String(v.energie) }),
     v.type === 'maison' ? t(`fields.maisonTypeOptions.${v.maisonType}`) : t(`fields.etageOptions.${v.etage}`),
+    v.type === 'maison' && String(v.terrain ?? '') !== '' && t('recap.terrain', { n: String(v.terrain) }),
   ]);
   const postes = v.type === 'maison' ? POSTES_MAISON : POSTES_APPARTEMENT;
   const notGood = postes.filter((p) => v[`poste_${p}`] !== 'bon');
   line(3, notGood.length ? notGood.map((p) => `${t(`fields.postes.${p}`)}${ctx.lang === 'fr' ? '\u00a0: ' : ': '}${t(`fields.posteOptions.${v[`poste_${p}`]}`).toLowerCase()}`) : [t('recap.allGood')]);
   line(4, [
-    Number(v.garages) > 0 && t('recap.garages', { n: String(v.garages) }),
+    Number(v.garages) > 0 && garagesText(t, v.garages),
     Number(v.parkings) > 0 && t('recap.parkings', { n: String(v.parkings) }),
     v.cave === true && t('fields.cave'),
     Number(String(v.terrasse ?? '0').replace(',', '.')) > 0 && t('recap.terrasse', { n: String(v.terrasse) }),
@@ -302,7 +310,7 @@ ${energyScale(ctx)}
 ${
   house
     ? `${choices(ctx, 'maisonType', t('fields.maisonType'), opts(t, 'fields.maisonTypeOptions', MAISON_TYPES, { mitoyenne: 'mitoyenne', jumelee: 'jumelee', isolee: 'isolee' }), 'tiles', undefined, ctx.geo?.maisonType)}
-${slider(ctx, 'terrain', t('fields.terrain'), t('fields.terrainSlider'), { min: 0, max: 2000, step: 10, help: t('fields.terrainHelp'), ico: 'jardin', note: ctx.geo?.terrain })}`
+${slider(ctx, 'terrain', t('fields.terrain'), t('fields.terrainSlider'), { min: 0, max: 10000, step: 10, help: t('fields.terrainHelp'), ico: 'jardin', note: ctx.geo?.terrain })}`
     : `${choices(ctx, 'etage', t('fields.etage'), ['0', '1', '2', '3', '4', '5'].map((value) => ({ value, label: t(`fields.etageChips.${value}`) })), 'chips', 'escalier')}
 ${choices(ctx, 'ascenseur', t('fields.ascenseur'), [{ value: 'oui', label: t('yes') }, { value: 'non', label: t('no') }], 'chips', 'ascenseur')}`
 }`;
@@ -313,7 +321,7 @@ const POSTE_DOTS: Record<string, string> = { mauvais: 'd-bad', moyen: 'd-mid', b
 function step3(ctx: Ctx): string {
   const { t, v } = ctx;
   const postes = v.type === 'maison' ? POSTES_MAISON : POSTES_APPARTEMENT;
-  return `<div class="fill-all"><button type="button" class="link-btn" data-fill-all="bon">${icon('check', 'ico ico-xs')}<span>${esc(t('fields.allGood'))}</span></button></div>
+  return `<div class="fill-all"><button type="button" class="link-btn" data-fill-all="bon">${icon('check', 'ico ico-xs')}<span>${esc(t('fields.allGood'))}</span></button><button type="button" class="link-btn" data-action="undo-fill" hidden>${esc(t('fields.allGoodUndo'))}</button></div>
 ${postes
   .map((p) => {
     const name = `poste_${p}`;
@@ -344,7 +352,7 @@ function step4(ctx: Ctx): string {
   ${toggle(ctx, 'cave', t('fields.cave'), t('fields.caveHint'), 'cave')}
   ${toggle(ctx, 'jardin', t('fields.jardin'), t('fields.jardinHint'), 'jardin')}
 </div>
-${slider(ctx, 'terrasse', t('fields.terrasse'), t('fields.terrasseSlider'), { min: 0, max: v.type === 'maison' ? 150 : 60, step: 1, ico: 'terrasse' })}`;
+${slider(ctx, 'terrasse', t('fields.terrasse'), t('fields.terrasseSlider'), { min: 0, max: 150, step: 1, ico: 'terrasse' })}`;
 }
 
 function step5(ctx: Ctx): string {
@@ -373,7 +381,7 @@ function step6(ctx: Ctx): string {
 </div>
 ${input(ctx, 'email', t('fields.email'), { type: 'email', autocomplete: 'email', inputmode: 'email', maxlength: 254 })}
 <fieldset class="field phone${phoneErr ? ' has-error' : ''}" data-field="numero">
-  <legend><span>${esc(t('fields.telephone'))}</span></legend>
+  <legend><span>${esc(t('fields.telephone'))} <span class="optional">(${esc(t('fields.telephoneOptional'))})</span></span></legend>
   <p class="help" id="numero-help">${esc(t('fields.numeroWhy'))}</p>
   <div class="phone-row">
     <div class="phone-code">
@@ -384,10 +392,11 @@ ${input(ctx, 'email', t('fields.email'), { type: 'email', autocomplete: 'email',
     </div>
     <div class="phone-number">
       <label for="numero" class="sr-only">${esc(t('fields.numero'))}</label>
-      <input type="tel" id="numero" name="numero" value="${esc(ctx.v.numero ?? '')}" autocomplete="tel-national" inputmode="tel" maxlength="20" placeholder="${esc(t('fields.numeroPlaceholder'))}" aria-required="true"${invalid(ctx, 'numero')}${describedBy(ctx, 'numero', true)}>
+      <input type="tel" id="numero" name="numero" value="${esc(ctx.v.numero ?? '')}" autocomplete="tel-national" inputmode="tel" maxlength="20" placeholder="${esc(t('fields.numeroPlaceholder'))}"${invalid(ctx, 'numero')}${describedBy(ctx, 'numero', true)}>
     </div>
   </div>
   ${errorMessage(ctx, 'numero')}
+  ${ctx.phone ? `<p class="help call-me">${esc(t('fields.callMe'))} <a href="tel:${esc(ctx.phone.replace(/\s/g, ''))}" target="_top">${esc(ctx.phone)}</a></p>` : ''}
 </fieldset>
 <div class="field${hasErr(ctx, 'message')}" data-field="message">
   <label for="message">${labelText(ctx, t('fields.message'), true)}</label>

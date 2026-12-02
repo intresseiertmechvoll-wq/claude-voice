@@ -42,6 +42,33 @@ describe('API /api/estimate', () => {
     expect(sent.text).toContain('Détail du calcul');
   });
 
+  it('Téléphone facultatif : un envoi sans numéro passe, l’e-mail du lead dit de répondre par e-mail', async () => {
+    const { fetchMock, env, deps } = setup();
+    const res = await handleEstimate(req(body({ contact: { numero: '' } })), env, deps);
+    expect(res.status).toBe(200);
+    expect(((await res.json()) as any).ok).toBe(true);
+    const sent = JSON.parse((fetchMock.mock.calls[0] as unknown as [string, RequestInit])[1].body as string);
+    expect(sent.text).toContain('Pas de téléphone – répondre par e-mail');
+    expect(sent.text).toContain('Qualité du contact : Pas de téléphone');
+    expect(sent.text).not.toContain('Téléphone plausible');
+  });
+
+  it('Téléphone facultatif : un numéro rempli mais faux reste refusé', async () => {
+    const { fetchMock, env, deps } = setup();
+    for (const [numero, code] of [['123', 'phone'], ['621 111 111', 'phone_fake']]) {
+      const res = await handleEstimate(req(body({ contact: { numero } })), env, deps);
+      expect(res.status).toBe(400);
+      expect(((await res.json()) as any).errors).toEqual({ numero: code });
+    }
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+
+  it('E-mail toujours obligatoire', async () => {
+    const { env, deps } = setup();
+    const res = await handleEstimate(req(body({ contact: { email: '', numero: '' } })), env, deps);
+    expect(((await res.json()) as any).errors).toEqual({ email: 'required' });
+  });
+
   it('Un envoi sans la case RGPD est refusé', async () => {
     const { fetchMock, env, deps } = setup();
     const res = await handleEstimate(req(body({ contact: { rgpd: false } })), env, deps);

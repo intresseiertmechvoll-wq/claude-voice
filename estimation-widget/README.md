@@ -425,6 +425,8 @@ Quatre repères repliés sont disponibles. Celui de l’étape 2 reste près de 
 | 1 · Le bien | Prix moyen des appartements publié si au moins dix ventes restent après traitement. | [Observatoire de l’Habitat et STATEC, prix de vente des appartements par commune](https://data.public.lu/fr/datasets/prix-de-vente-des-appartements-par-commune/) |
 | 2 · Les détails | La surface habitable comprend les pièces à vivre, les pièces d’eau et les circulations intérieures. | [Guichet.lu / ILNAS, calcul de la surface habitable](https://guichet.public.lu/fr/citoyens/logement/construction-renovation-transformation/surface-habitable/calcul-surface-habitable.html) |
 | 4 · Les annexes | Une série séparée donne des prix au m² hors garages, places extérieures et caves. | [Observatoire de l’Habitat, prix affinés hors annexes](https://data.public.lu/fr/datasets/prix-de-vente-des-appartements-prix-affines-hors-annexes-par-commune/) |
+| 1 · Le bien (maison) | Prix annoncés des maisons publiés chaque trimestre par commune, sur les annonces des douze mois précédents (consulté le 02/12/2026). | [Observatoire de l’Habitat, prix annoncés des logements par commune](https://data.public.lu/fr/datasets/prix-annonces-des-logements-par-commune/) |
+| 4 · Les annexes (maison) | Les prix annoncés sont demandés par le vendeur, avant toute négociation (consulté le 02/12/2026). | [Observatoire de l’Habitat, prix annoncés des logements par commune](https://data.public.lu/fr/datasets/prix-annonces-des-logements-par-commune/) |
 | 5 · Le projet | Les loyers des annonces sont les montants demandés avant négociation. | [Observatoire de l’Habitat, loyers annoncés par commune](https://data.public.lu/fr/datasets/loyers-annonces-des-logements-par-commune/) |
 
 ## Écran d'analyse

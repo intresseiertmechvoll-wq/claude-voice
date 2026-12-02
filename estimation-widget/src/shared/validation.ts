@@ -262,7 +262,9 @@ const CHECKS: Record<string, FieldCheck> = {
     return isDisposableEmail(s) ? 'email_temp' : s.toLowerCase();
   },
   indicatif: (r) => (/^\+[1-9]\d{0,3}$/.test(str(r.indicatif)) ? str(r.indicatif) : 'phone'),
+  // Facultatif : vide = pas de téléphone (réponse par e-mail) ; rempli = mêmes contrôles qu'avant
   numero: (r) => {
+    if (str(r.numero).replace(/[\s.\-/() ]/g, '') === '') return '';
     const p = normalizePhone(r.indicatif, r.numero);
     return p.startsWith('+') && isFakePhone(str(r.indicatif), p) ? 'phone_fake' : p;
   },

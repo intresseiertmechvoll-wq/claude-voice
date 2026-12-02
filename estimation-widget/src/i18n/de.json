@@ -4,13 +4,12 @@
   },
   "intro": {
     "title": "Was ist Ihr Zuhause wert?",
-    "text": "Beantworten Sie ein paar Fragen. Vor der Verkaufspreisspanne fragt Jason nach Ihren Kontaktdaten, damit er sich zu Ihrer Immobilie melden kann.",
+    "text": "Beantworten Sie ein paar Fragen und hinterlassen Sie Ihre Kontaktdaten. Danach sehen Sie Ihre Preisspanne, und ich melde mich persönlich zu Ihrer Immobilie.",
     "kicker": "Kostenlose Bewertung · ImmoBuild Kohn",
     "badges": {
       "free": "Kostenlos",
       "commitment": "Unverbindlich",
-      "official": "Öffentliche Daten",
-      "instant": "Sofortiges Ergebnis"
+      "official": "Öffentliche Daten"
     },
     "language": "Sprache",
     "titleAd": {
@@ -121,7 +120,7 @@
       "inconnu": "Weiß nicht"
     },
     "garages": "Garagen",
-    "parkings": "Außenstellplätze",
+    "parkings": "Stellplätze draußen",
     "cave": "Keller",
     "terrasse": "Balkon oder Terrasse (m²)",
     "jardin": "Garten",
@@ -185,7 +184,7 @@
       "moyen": "Mittel",
       "bon": "Gut",
       "neuf": "Neu",
-      "inconnu": "?"
+      "inconnu": "Weiß nicht"
     },
     "posteUnknownLabel": "Weiß nicht",
     "caveHint": "Privat",
@@ -205,8 +204,8 @@
     "energieHigh": "Hoher Verbrauch",
     "communePlaceholder": "z. B. Dudelange",
     "numeroPlaceholder": "621 483 920",
-    "communeNoData": "Für diesen Immobilientyp in {commune} gibt es online keinen Preis. Sie können fortfahren und Jason um eine Bewertung bitten.",
-    "numeroWhy": "Nur, um Sie zu Ihrer Immobilie zu kontaktieren.",
+    "communeNoData": "Für diesen Immobilientyp in {commune} gibt es online keinen Preis. Sie können fortfahren und mich um eine Bewertung bitten.",
+    "numeroWhy": "Handy oder Festnetz, falls Sie lieber angerufen werden. Sonst antworte ich per E-Mail.",
     "emailTypo": "Meinten Sie",
     "terrainAres": "In Ar? {a} a = {m2} m². Bitte die Fläche in m² angeben.",
     "objectifHelp": "Sie erhalten eine Schätzung des Verkaufspreises, auch wenn Sie vermieten möchten.",
@@ -215,7 +214,11 @@
     "rueSuggestions": "Vorgeschlagene Adressen: {n}",
     "rueFound": "Adresse auf der amtlichen Karte gefunden.",
     "geoTerrain": "Kataster: {m2} m² (Parzelle {parcelle}). Bitte anpassen, wenn das Grundstück aus mehreren Parzellen besteht.",
-    "geoMaisonType": "Aus dem Katasterplan erkannt, bitte prüfen."
+    "geoMaisonType": "Aus dem Katasterplan erkannt, bitte prüfen.",
+    "telephoneOptional": "freiwillig",
+    "callMe": "Lieber selbst anrufen?",
+    "allGoodUndo": "Rückgängig",
+    "terrainAresUse": "{m2} m² übernehmen"
   },
   "errors": {
     "required": "Dieses Feld ist erforderlich.",
@@ -225,7 +228,7 @@
     "email_temp": "Wegwerf-E-Mail-Adressen werden nicht akzeptiert. Bitte geben Sie eine Adresse an, die Sie lesen.",
     "email_domain": "Diese E-Mail-Domain existiert nicht. Bitte prüfen Sie die Adresse.",
     "phone": "Diese Nummer ist ungültig. Beispiel: 621 483 920.",
-    "phone_fake": "Diese Nummer scheint unvollständig oder erfunden. Jason ruft Sie unter dieser Nummer zurück.",
+    "phone_fake": "Diese Nummer scheint unvollständig. Bitte prüfen Sie sie.",
     "rgpd": "Bitte setzen Sie hier ein Häkchen, um Ihre Bewertung zu sehen.",
     "commune": "Bitte wählen Sie eine Gemeinde aus der Liste.",
     "summary": "Bitte korrigieren Sie die markierten Felder.",
@@ -241,7 +244,7 @@
     "low": "Untere Schätzung",
     "lowText": "",
     "market": "Marktwert",
-    "marketText": "Preis vergleichbarer Immobilien in Ihrer Gemeinde",
+    "marketText": "Berechnet aus den öffentlichen Preisen Ihrer Gemeinde",
     "high": "Obere Schätzung",
     "highText": "",
     "indicativeTitle": "Richtwert",
@@ -332,7 +335,8 @@
     "garages": "{n} Garage(n)",
     "parkings": "{n} Stellplatz/-plätze",
     "terrasse": "Außenfläche {n} m²",
-    "allGood": "Bauteile: alle in gutem Zustand"
+    "allGood": "Bauteile: alle in gutem Zustand",
+    "garage1": "1 Garage"
   },
   "agent": {
     "title": "Ich kümmere mich um Ihre Anfrage",
@@ -341,11 +345,11 @@
   "trust": {
     "free": "Kostenlos und unverbindlich",
     "data": "Ihre Daten gehen nur an ImmoBuild Kohn",
-    "cookies": "Keine Cookies, keine Werbung",
+    "cookies": "Keine Werbe-Cookies, anonyme Messung",
     "line": "Kostenlos · unverbindlich · ohne Cookies",
-    "where": "Ihre Angaben und Kontaktdaten gehen per E-Mail an ImmoBuild Kohn, damit Jason sich zu dieser Immobilie bei Ihnen melden kann.",
-    "purpose": "Wir fragen nach Ihren Kontaktdaten, bevor wir die Preisspanne anzeigen.",
-    "purposeNoData": "Jason meldet sich bei Ihnen für eine persönliche Bewertung."
+    "where": "Ihre Angaben und Kontaktdaten gehen per E-Mail an ImmoBuild Kohn, damit ich mich zu dieser Immobilie bei Ihnen melden kann.",
+    "purpose": "Ich frage nach Ihren Kontaktdaten, bevor ich Ihnen die Preisspanne zeige.",
+    "purposeNoData": "Ich melde mich bei Ihnen für eine persönliche Bewertung."
   },
   "factors": {
     "taille": "Wohnungsgröße ({n} m²)",
@@ -363,7 +367,7 @@
     "petit_terrain": "Kleineres Grundstück als üblich",
     "grand_terrain": "Großes Grundstück",
     "garage": "Garage × {n}",
-    "parking": "Außenstellplatz × {n}",
+    "parking": "Stellplatz draußen × {n}",
     "cave": "Keller",
     "terrasse": "Balkon / Terrasse ({n} m²)"
   },
@@ -404,7 +408,7 @@
   },
   "whatif": {
     "title": "Was wäre, wenn…?",
-    "text": "Testen Sie, wie sich Renovierungen auf den Preis auswirken. Ihre ursprüngliche Bewertung bleibt gleich. Ich erhalte Ihre Versuche, um mit Ihnen darüber zu sprechen.",
+    "text": "Testen Sie, wie sich Renovierungen auf den Preis auswirken. Ihre ursprüngliche Bewertung bleibt gleich.",
     "energy": "Energieklasse nach der Renovierung",
     "etat": "Allgemeiner Zustand",
     "works": "Renovierungen",
@@ -431,14 +435,16 @@
     "step1": "Die Wohnungsbeobachtungsstelle veröffentlicht einen Mittelwert pro Gemeinde, wenn mindestens 10 Wohnungsverkäufe in die Auswertung eingehen.",
     "energie": "Um die Energieklasse einer Wohnung zu verbessern, bieten zugelassene Banken einen vom Staat garantierten „Klimakredit“ (prêt climatique) an.",
     "surface": "Zur Wohnfläche zählen Wohnräume, Bad und WC sowie Innenflächen wie Flure.",
-    "step4": "Die Wohnungsbeobachtungsstelle veröffentlicht auch Quadratmeterpreise für Wohnungen ohne den Wert von Garagen, Außenstellplätzen und Kellern.",
+    "step4": "Die Wohnungsbeobachtungsstelle veröffentlicht auch Quadratmeterpreise für Wohnungen ohne den Wert von Garagen, Stellplätzen draußen und Kellern.",
     "step5": "Die Statistik der Angebotsmieten zeigt, welche Miete Vermieter vor der Verhandlung verlangen.",
-    "surfaceTitle": "Was zählt zur Wohnfläche?"
+    "surfaceTitle": "Was zählt zur Wohnfläche?",
+    "step1Maison": "Für Häuser veröffentlicht die Wohnungsbeobachtungsstelle jedes Quartal Angebotspreise pro Gemeinde, berechnet aus den Anzeigen der letzten zwölf Monate.",
+    "step4Maison": "Angebotspreise sind die Preise, die Verkäufer beim Inserieren verlangen, vor jeder Verhandlung. Es sind nicht die tatsächlich gezahlten Preise."
   },
   "coach": {
-    "start": "Guten Tag, ich bin Jason. Ein paar Fragen, dann gibt es Ihre Preisspanne.",
+    "start": "Guten Tag, ich bin Jason. Ein paar Fragen, Ihre Kontaktdaten, dann Ihre Preisspanne.",
     "step2": "Eine ungefähre Wohnfläche reicht mir für den Anfang.",
-    "step3": "Unsicher? Wählen Sie „?“, wir besprechen das gemeinsam.",
+    "step3": "Unsicher? Wählen Sie „Weiß nicht“, das besprechen wir gemeinsam.",
     "step4": "Garage, Keller, Terrasse: Auch die kleinen Extras zählen beim Preis.",
     "step5": "Ihr Vorhaben hilft mir, Sie zum richtigen Zeitpunkt anzurufen.",
     "step6": "Ihre Nummer nutze ich nur für Ihre Immobilie. Versprochen.",
@@ -448,7 +454,7 @@
     "energieGood": "Klasse {c}: heute ein echter Pluspunkt.",
     "energieBad": "Klasse {c}, notiert. Mit Renovierungen lässt sich da einiges ändern.",
     "energieUnknown": "Den Energiepass nicht zur Hand? Dann geht’s ohne weiter.",
-    "allGood": "Ich habe überall „Gut“ gesetzt. Passen Sie an, was nicht stimmt.",
+    "allGood": "Ich habe überall dort „Gut“ gesetzt, wo noch nichts gewählt war. Passen Sie an, was nicht stimmt.",
     "bad": "Danke, gut, das schon jetzt zu wissen.",
     "garage": "Eine Garage? Super, die zählt beim Preis mit.",
     "jardin": "Ein eigener Garten? Sehr schön, den berücksichtige ich.",

@@ -1,7 +1,11 @@
 import type { T } from '../i18n';
 import { esc } from './html';
 
-export type FactKey = 'step1' | 'surface' | 'energie' | 'step4' | 'step5';
+export type FactKey = 'step1' | 'step1Maison' | 'surface' | 'energie' | 'step4' | 'step4Maison' | 'step5';
+
+// Observatoire de l’Habitat, consulté le 02/12/2026 : prix demandés par le vendeur, avant toute négociation ;
+// statistiques des prix annoncés des maisons par commune, sur les annonces des douze mois précédents.
+const MAISONS = 'https://data.public.lu/fr/datasets/prix-annonces-des-logements-par-commune/';
 
 const sources: Record<FactKey, string> = {
   // Observatoire de l’Habitat / STATEC, consulté le 18/11/2026 (seuil après sélection et traitements).
@@ -15,6 +19,8 @@ const sources: Record<FactKey, string> = {
   step4: 'https://data.public.lu/fr/datasets/prix-de-vente-des-appartements-prix-affines-hors-annexes-par-commune/',
   // Observatoire de l’Habitat, consulté le 18/11/2026 (loyers demandés avant négociation).
   step5: 'https://data.public.lu/fr/datasets/loyers-annonces-des-logements-par-commune/',
+  step1Maison: MAISONS,
+  step4Maison: MAISONS,
 };
 
 /** Petite information sourcée, repliée par défaut. « surface » se place sous le champ de surface (étape 2). */

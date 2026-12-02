@@ -190,7 +190,7 @@ export async function handleEstimate(request: Request, env: Env, deps: Partial<D
   const requestKey = await digest(JSON.stringify([v.value.lang, v.value.answers, v.value.contact]));
   // Texte du consentement « mesure des annonces » dans la langue du visiteur (preuve) ; en cas d'échec, repli sur le français
   await loadLang(v.value.lang).catch((e) => d.log('Langue non chargée :', (e as Error).message));
-  const mail = leadEmail(v.value, est, d.now(), geo, { emailDomain, phoneSequence: isSequencePhone(v.value.contact.telephone), clientCopy,
+  const mail = leadEmail(v.value, est, d.now(), geo, { emailDomain, phoneSequence: isSequencePhone(v.value.contact.telephone), noPhone: !v.value.contact.telephone, clientCopy,
     metaConfigured: metaConfigured(env), googleConversionName: config.adsMeasure.googleConversionName });
   const sent = await sendMail(env, d, { ...mail, replyTo: v.value.contact.email, idempotencyKey: `lead-${requestKey}` });
   const duplicate = sent === 'duplicate';
