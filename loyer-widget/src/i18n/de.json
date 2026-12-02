@@ -165,6 +165,8 @@
     "message": "Nachricht",
     "rgpd": "Ich bin einverstanden, dass ImmoBuild Kohn diese Angaben nutzt, um mich wegen meiner Immobilie zu kontaktieren, wie in der {link} beschrieben.",
     "rgpdLink": "Datenschutzerklärung",
+    "demandeInfo": "Mit Ihrer Anfrage übermitteln Sie uns diese Kontaktdaten. ImmoBuild Kohn nutzt sie, um Ihnen zu dieser Anfrage zu antworten, wie in der {link} beschrieben.",
+    "rappel": "Freiwillig: Ich bin auch einverstanden, dass ImmoBuild Kohn mir sein Angebot zur Mietverwaltung vorstellt.",
     "honeypot": "Dieses Feld nicht ausfüllen"
   },
   "errors": {

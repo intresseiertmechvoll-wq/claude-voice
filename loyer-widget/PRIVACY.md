@@ -30,6 +30,15 @@ L'estimation calculée (3 loyers et détail du calcul) et une priorité (chaud, 
 
 Base légale proposée : le **consentement** (case à cocher obligatoire, non cochée au départ) pour 1 et 2 ; l'**intérêt légitime** (sécurité) pour 3. **À valider** avec ta politique actuelle.
 
+**Deuxième variante prête (réglage `consentement` dans `config.json`)** – à n'activer qu'après l'avis d'un juriste (question prête : `docs/question-juriste.md`) :
+
+| Réglage | Ce que voit le visiteur à l'étape 4 | Base légale proposée (À VALIDER) | Ce que dit l'e-mail du lead (ligne « Accord ») |
+| --- | --- | --- | --- |
+| `"case"` (aujourd'hui) | une case **obligatoire** « J'accepte qu'ImmoBuild Kohn utilise ces informations pour me recontacter… » ; sans elle, pas de résultat | consentement (art. 6, paragraphe 1, point a) – risque signalé : consentement lié (art. 7, paragraphe 4) | « case cochée : accepte d'être recontacté au sujet de son bien » |
+| `"demande"` | une **phrase d'information** (« En demandant votre estimation, vous nous transmettez ces coordonnées. ImmoBuild Kohn les utilise pour vous répondre au sujet de cette demande… ») + une case **facultative**, non cochée, « j'accepte aussi qu'ImmoBuild Kohn me présente son offre de gestion locative » | 1 et réponse à la demande : mesures précontractuelles prises à la demande de la personne (art. 6, paragraphe 1, point b) ; offre de gestion locative : consentement facultatif (art. 6, paragraphe 1, point a) | « demande d'estimation seulement : … pas d'offre commerciale non demandée » ou « demande d'estimation + accepte de recevoir une offre de gestion locative » |
+
+En mode `"demande"`, si la case facultative n'est **pas** cochée, la ligne « Accord » de l'e-mail te le rappelle : répondre à sa demande, sans lui proposer d'office la gestion locative. Ce tableau n'est pas un avis juridique.
+
 ## 3. Où vont les données
 
 | Étape | Prestataire | Ce qui se passe | Où |

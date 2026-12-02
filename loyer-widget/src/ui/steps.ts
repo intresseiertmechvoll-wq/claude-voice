@@ -1,6 +1,7 @@
 /** Rendu des 4 étapes du questionnaire (HTML) */
 import { deCanton, type T } from '../i18n';
 import type { Lang } from '../shared/types';
+import type { ModeConsentement } from '../shared/consentement';
 import { COMMUNES } from '../shared/communes';
 import { DISPONIBILITES, ENERGIES, ETATS, EXTERIEURS, GESTIONS } from '../shared/types';
 import { LIMITS, PHONE_CODES, type Errors } from '../shared/validation';
@@ -19,6 +20,8 @@ export interface Ctx {
   quickCommunes: string[];
   /** une copie du résultat est envoyée au visiteur (config.json → copieVisiteur) */
   copieVisiteur?: boolean;
+  /** case de l'étape 4 : "case" (obligatoire) ou "demande" (information + case facultative) ; défaut "case" */
+  consentement?: ModeConsentement;
   /** Cloudflare Turnstile actif (config.json → turnstileSiteKey) */
   turnstile?: boolean;
 }
@@ -334,13 +337,21 @@ ${input(ctx, 'email', t('fields.email'), { type: 'email', autocomplete: 'email',
   <label for="website">${esc(t('fields.honeypot'))}</label>
   <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" value="">
 </div>
-<div class="field checkbox${hasErr(ctx, 'rgpd')}" data-field="rgpd">
+${ctx.consentement === 'demande'
+    ? `<p class="info-demande" id="demande-info">${esc(t('fields.demandeInfo')).replace('{link}', link)}</p>
+<div class="field checkbox" data-field="rappel">
+  <label class="check">
+    <input type="checkbox" id="rappel" name="rappel"${ctx.v.rappel === true ? ' checked' : ''}>
+    <span>${esc(t('fields.rappel'))}</span>
+  </label>
+</div>`
+    : `<div class="field checkbox${hasErr(ctx, 'rgpd')}" data-field="rgpd">
   <label class="check">
     <input type="checkbox" id="rgpd" name="rgpd"${ctx.v.rgpd === true ? ' checked' : ''} aria-required="true"${invalid(ctx, 'rgpd')}${describedBy(ctx, 'rgpd', false)}>
     <span>${esc(t('fields.rgpd')).replace('{link}', link)}</span>
   </label>
   ${errorMessage(ctx, 'rgpd')}
-</div>
+</div>`}
 ${ctx.turnstile ? '<div id="ts-widget" class="turnstile"></div>' : ''}
 <p class="trust">${icon('bouclier', 'ico ico-sm')}<span>${esc(t('trust.line'))}<br>${esc(t(ctx.copieVisiteur ? 'trust.whereCopie' : 'trust.where'))}</span></p>`;
 }

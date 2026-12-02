@@ -3,6 +3,7 @@
  * saisie) et sur le serveur (seule vérification qui compte).
  */
 import { COMMUNE_NAMES } from './communes';
+import { MODE_CONSENTEMENT, type ModeConsentement } from './consentement';
 import {
   DISPONIBILITES,
   ENERGIES,
@@ -39,8 +40,12 @@ const TEXT_MAX = { prenom: 80, nom: 80, message: 2000, email: 254, page: 500 };
 
 export const TOTAL_STEPS = 4;
 
-/** Champs demandés à chaque étape (1 à 4) */
-export function stepFields(step: number, type: unknown): string[] {
+/**
+ * Champs demandés à chaque étape (1 à 4).
+ * Étape 4 : case obligatoire « rgpd » (mode "case") ou case facultative « rappel » (mode "demande"),
+ * voir src/shared/consentement.ts.
+ */
+export function stepFields(step: number, type: unknown, mode: ModeConsentement = MODE_CONSENTEMENT): string[] {
   const isHouse = type === 'maison';
   switch (step) {
     case 1:
@@ -50,7 +55,7 @@ export function stepFields(step: number, type: unknown): string[] {
     case 3:
       return ['proprietaire', 'dejaLoue', 'gestion', 'disponibilite'];
     case 4:
-      return ['prenom', 'nom', 'email', 'indicatif', 'numero', 'message', 'rgpd'];
+      return ['prenom', 'nom', 'email', 'indicatif', 'numero', 'message', mode === 'demande' ? 'rappel' : 'rgpd'];
     default:
       return [];
   }
@@ -217,6 +222,8 @@ const CHECKS: Record<string, FieldCheck> = {
   numero: (r) => normalizePhone(r.indicatif, r.numero),
   message: (r) => optText(r.message, TEXT_MAX.message, true),
   rgpd: (r) => (r.rgpd === true || r.rgpd === 'on' ? true : 'rgpd'),
+  // Case facultative du mode "demande" : seule une case cochée vaut accord ; tout le reste = non
+  rappel: (r) => r.rappel === true || r.rappel === 'on',
 };
 
 const ERROR_CODES = new Set<unknown>(['required', 'invalid', 'range', 'email', 'phone', 'phone_pays', 'rgpd', 'taille', 'trop_chambres']);
@@ -241,7 +248,7 @@ export type ValidationResult =
   | { ok: false; errors: Errors; bot?: boolean };
 
 /** Vérification complète d'un envoi (côté serveur) */
-export function validateSubmission(body: unknown): ValidationResult {
+export function validateSubmission(body: unknown, mode: ModeConsentement = MODE_CONSENTEMENT): ValidationResult {
   if (!body || typeof body !== 'object' || Array.isArray(body)) return { ok: false, errors: { form: 'invalid' } };
   const b = body as Raw;
   // Honeypot : champ invisible pour un humain. S'il est rempli, c'est un robot.
@@ -251,7 +258,7 @@ export function validateSubmission(body: unknown): ValidationResult {
   if (!b.answers || typeof b.answers !== 'object' || !b.contact || typeof b.contact !== 'object') return { ok: false, errors: { form: 'invalid' } };
   const raw: Raw = { ...(b.answers as Raw), ...(b.contact as Raw) };
 
-  const fields = [1, 2, 3, 4].flatMap((s) => stepFields(s, raw.type));
+  const fields = [1, 2, 3, 4].flatMap((s) => stepFields(s, raw.type, mode));
   const { values: v, errors } = checkFields(raw, fields);
   if (Object.keys(errors).length) return { ok: false, errors };
 
@@ -291,6 +298,8 @@ export function validateSubmission(body: unknown): ValidationResult {
         email: v.email as string,
         telephone: v.numero as string,
         message: v.message as string,
+        // "case" : la case obligatoire couvre le rappel ; "demande" : accord facultatif, séparé
+        accord: mode === 'demande' ? { base: 'demande', offreGestion: v.rappel === true } : { base: 'case', offreGestion: true },
       },
     },
   };

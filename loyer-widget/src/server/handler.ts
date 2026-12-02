@@ -14,6 +14,7 @@ import type { AnalyticsEngine } from './etapes';
 import { allowSubmission, refundSubmission, type KVLike } from '../shared/ratelimit';
 import type { Dataset, References } from '../shared/types';
 import { validateSubmission } from '../shared/validation';
+import { MODE_CONSENTEMENT, type ModeConsentement } from '../shared/consentement';
 
 export interface Env {
   RESEND_API_KEY?: string;
@@ -44,6 +45,8 @@ export interface Deps {
   params: Params;
   /** copie du résultat au visiteur (config.json → copieVisiteur) */
   copieVisiteur: boolean;
+  /** case de l'étape 4 (config.json → consentement), voir src/shared/consentement.ts */
+  consentement: ModeConsentement;
   /** Cloudflare : continuer un travail après la réponse (envoi des leads en attente) */
   waitUntil?: (p: Promise<unknown>) => void;
 }
@@ -56,6 +59,7 @@ export const defaultDeps = (): Deps => ({
   refs: references as References,
   params: params as Params,
   copieVisiteur: config.copieVisiteur === true,
+  consentement: MODE_CONSENTEMENT,
 });
 
 export const json = (body: unknown, status = 200) =>
@@ -155,7 +159,7 @@ export async function handleEstimate(request: Request, env: Env, deps: Partial<D
   if ('error' in r) return r.error;
   const body = r.body;
 
-  const v = validateSubmission(body);
+  const v = validateSubmission(body, d.consentement);
   if (!v.ok) {
     // Robot (honeypot rempli) : rien n'est calculé ni envoyé
     if (v.bot) return json({ ok: false, error: 'rejected' }, 400);
