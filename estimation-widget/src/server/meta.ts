@@ -46,7 +46,8 @@ export async function metaPayload(l: MetaLead, testCode?: string) {
         user_data: {
           fbc: `fb.1.${l.ads.clickAt ?? l.nowMs}.${l.ads.fbclid}`,
           em: [await sha256(l.email.trim().toLowerCase())],
-          ph: [await sha256(l.telephone.replace(/\D/g, ''))],
+          // Téléphone facultatif : pas de hash d'une chaîne vide
+          ...(l.telephone ? { ph: [await sha256(l.telephone.replace(/\D/g, ''))] } : {}),
           client_user_agent: l.userAgent.slice(0, 500),
         },
       },

@@ -113,6 +113,14 @@ describe('Serveur : Meta (API Conversions) et Google (ligne d’import)', () => 
     expect(lead()).toMatch(/Consentement : oui, le 2026-11-09T10:00:00.000Z \(texte pub-v1, FR\) : « J’accepte qu’ImmoBuild Kohn indique à Meta/);
   });
 
+  it('Sans téléphone (facultatif) : pas de « ph » envoyé à Meta', async () => {
+    const { deps, metaCall } = setup();
+    const b = withAds({ consent: true, fbclid: FBCLID, clickAt: NOW.getTime() - 120_000 });
+    const res = await handleEstimate(req({ ...b, contact: { ...b.contact, numero: '' } }), { RESEND_API_KEY: 're', LEAD_EMAIL: 'contact@immobuild.lu', ...META }, deps);
+    expect(res.status).toBe(200);
+    expect(metaCall()!.body.data[0].user_data.ph).toBeUndefined();
+  });
+
   it('Sans la case : aucun appel à Meta, l’e-mail dit « non »', async () => {
     const { deps, metaCall, lead } = setup();
     const b = { ...body(), source: { fbclid: true } };

@@ -46,8 +46,11 @@ const eur = (v: number | null) => (v === null ? '—' : new Intl.NumberFormat('f
 const pct = (v: number) => `${v > 0 ? '+' : ''}${(v * 100).toFixed(1).replace('.', ',')} %`;
 const yn = (v: boolean | null) => (v === null ? '—' : v ? 'Oui' : 'Non');
 
-/** « +352621483920 » → « +352 621 483 920 » */
+export const NO_PHONE = 'Pas de téléphone – répondre par e-mail';
+
+/** « +352621483920 » → « +352 621 483 920 » ; vide (téléphone facultatif) → NO_PHONE */
 export function formatPhone(p: string): string {
+  if (!p) return NO_PHONE;
   const m = p.match(/^(\+352|\+\d{2})(\d+)$/);
   if (!m) return p;
   return `${m[1]} ${m[2].replace(/(\d{3})(?=\d{2,})/g, '$1 ')}`;
@@ -80,6 +83,8 @@ export interface LeadChecks {
   emailDomain?: 'verified' | 'no_mail' | 'nxdomain' | 'unknown';
   /** le numéro se termine par une suite de chiffres (234567) : accepté, à vérifier */
   phoneSequence?: boolean;
+  /** téléphone laissé vide (facultatif) */
+  noPhone?: boolean;
   /** le visiteur reçoit aussi son estimation par e-mail (config.customerEmail) */
   clientCopy?: boolean;
   /** API Conversions de Meta configurée (META_PIXEL_ID + META_CAPI_TOKEN) */
@@ -130,7 +135,7 @@ export function qualityLine(checks: LeadChecks | undefined): string {
         : d === 'unknown'
           ? 'domaine de l’e-mail non vérifiable (délai dépassé ou DNS injoignable)'
           : 'domaine de l’e-mail —';
-  const tel = checks?.phoneSequence ? 'Téléphone : suite de chiffres, à vérifier' : 'Téléphone plausible ✓';
+  const tel = checks?.noPhone ? 'Pas de téléphone' : checks?.phoneSequence ? 'Téléphone : suite de chiffres, à vérifier' : 'Téléphone plausible ✓';
   return `${tel} · ${mail}`;
 }
 

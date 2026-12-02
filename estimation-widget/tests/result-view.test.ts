@@ -23,7 +23,7 @@ describe('Écran de résultat', () => {
     expect(html).not.toContain('data-testid="indicative"');
     expect(html).toContain('Elle ne remplace pas une estimation sur place.');
     expect(html).toContain('Estimation basse');
-    expect(html).toContain('Prix de biens comparables dans votre commune');
+    expect(html).toContain('Calculé à partir des prix publics de votre commune');
     expect(html).toContain('Estimation haute');
   });
 

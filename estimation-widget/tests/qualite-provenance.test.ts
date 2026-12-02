@@ -75,9 +75,9 @@ describe('Téléphone : numéros manifestement inventés', () => {
     await loadLang('de');
     await loadLang('en');
     expect(errorKey('numero', 'phone_fake')).toBe('errors.phone_fake');
-    expect(translator('fr')('errors.phone_fake')).toBe('Ce numéro semble incomplet ou fictif. Jason vous rappellera à ce numéro.');
-    expect(translator('de')('errors.phone_fake')).toContain('Jason ruft Sie unter dieser Nummer zurück');
-    expect(translator('en')('errors.phone_fake')).toContain('Jason will call you back on this number');
+    expect(translator('fr')('errors.phone_fake')).toBe('Ce numéro semble incomplet. Vérifiez-le.');
+    expect(translator('de')('errors.phone_fake')).toBe('Diese Nummer scheint unvollständig. Bitte prüfen Sie sie.');
+    expect(translator('en')('errors.phone_fake')).toBe('This number looks incomplete. Please check it.');
     for (const l of ['fr', 'de', 'en'] as const) {
       for (const k of ['phone_fake', 'email_domain', 'email_temp']) expect(translator(l)(`errors.${k}`)).not.toBe(`errors.${k}`);
       expect(translator(l)('fields.numeroPlaceholder')).not.toContain('123 456');

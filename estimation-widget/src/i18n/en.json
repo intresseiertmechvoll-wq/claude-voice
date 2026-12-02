@@ -9,8 +9,7 @@
     "badges": {
       "free": "Free",
       "commitment": "No commitment",
-      "official": "Public data",
-      "instant": "Instant result"
+      "official": "Public data"
     },
     "language": "Language",
     "titleAd": {
@@ -185,7 +184,7 @@
       "moyen": "Average",
       "bon": "Good",
       "neuf": "New",
-      "inconnu": "?"
+      "inconnu": "Don’t know"
     },
     "posteUnknownLabel": "I don’t know",
     "caveHint": "Private",
@@ -206,7 +205,7 @@
     "communePlaceholder": "e.g. Dudelange",
     "numeroPlaceholder": "621 483 920",
     "communeNoData": "There is no online price for this property type in {commune}. You can continue to request a valuation from Jason.",
-    "numeroWhy": "Only to contact you about your property.",
+    "numeroWhy": "Mobile or landline, if you’d like a call. Otherwise I’ll reply by email.",
     "emailTypo": "Did you mean",
     "terrainAres": "In ares? {a} a = {m2} m². Please enter the area in m².",
     "objectifHelp": "The result estimates a sale price, even if you are thinking of renting the property out.",
@@ -215,17 +214,21 @@
     "rueSuggestions": "Suggested addresses: {n}",
     "rueFound": "Address found on the official map.",
     "geoTerrain": "Land register: {m2} m² (parcel {parcelle}). Change it if the plot has several parcels.",
-    "geoMaisonType": "Detected from the cadastral map, please check."
+    "geoMaisonType": "Detected from the cadastral map, please check.",
+    "telephoneOptional": "optional",
+    "callMe": "Prefer to call?",
+    "allGoodUndo": "Undo",
+    "terrainAresUse": "Use {m2} m²"
   },
   "errors": {
     "required": "This field is required.",
     "invalid": "This value is not valid.",
     "range": "This value is out of range.",
     "email": "This email address is not valid.",
-    "email_temp": "Temporary e-mail addresses are not accepted. Please use an address you actually read.",
-    "email_domain": "This e-mail domain does not exist. Please check the address.",
+    "email_temp": "Temporary email addresses are not accepted. Please use an address you actually read.",
+    "email_domain": "This email domain does not exist. Please check the address.",
     "phone": "This number is not valid. Example: 621 483 920.",
-    "phone_fake": "This number looks incomplete or made up. Jason will call you back on this number.",
+    "phone_fake": "This number looks incomplete. Please check it.",
     "rgpd": "Please tick this box to see your valuation.",
     "commune": "Please choose a municipality from the list.",
     "summary": "Please correct the highlighted fields.",
@@ -241,7 +244,7 @@
     "low": "Low estimate",
     "lowText": "",
     "market": "Market value",
-    "marketText": "Price of comparable properties in your municipality",
+    "marketText": "Calculated from public prices in your municipality",
     "high": "High estimate",
     "highText": "",
     "indicativeTitle": "Indicative estimate",
@@ -324,15 +327,16 @@
     "edit": "Edit",
     "editStep": "Edit: {step}",
     "surface": "{n} m²",
-    "chambres": "{n} bed.",
-    "sdb": "{n} bath.",
+    "chambres": "{n} bed",
+    "sdb": "{n} bath",
     "annee": "built in {n}",
     "energie": "energy class {c}",
     "terrain": "plot {n} m²",
-    "garages": "{n} garage(s)",
+    "garages": "{n} garages",
     "parkings": "{n} parking space(s)",
     "terrasse": "outdoor {n} m²",
-    "allGood": "Key components: all in good condition"
+    "allGood": "Key components: all in good condition",
+    "garage1": "1 garage"
   },
   "agent": {
     "title": "I’ll handle your request",
@@ -341,7 +345,7 @@
   "trust": {
     "free": "Free, no commitment",
     "data": "Your details only go to ImmoBuild Kohn",
-    "cookies": "No cookies, no advertising",
+    "cookies": "No advertising cookies, anonymous measurement",
     "line": "Free · no commitment · no cookies",
     "where": "Your answers and contact details are emailed to ImmoBuild Kohn so Jason can follow up about this property.",
     "purpose": "We ask for your contact details before showing the price range.",
@@ -404,7 +408,7 @@
   },
   "whatif": {
     "title": "What if…?",
-    "text": "See how renovation work would change the price. Your original valuation stays the same. I receive your tries so we can talk about them.",
+    "text": "See how renovation work would change the price. Your original valuation stays the same.",
     "energy": "Energy class after renovation",
     "etat": "Overall condition",
     "works": "Renovation work",
@@ -433,12 +437,14 @@
     "surface": "Living area includes living spaces, bathrooms and toilets, and indoor circulation areas such as hallways.",
     "step4": "The Housing Observatory also publishes apartment prices per m² with the value of garages, outdoor parking and cellars removed.",
     "step5": "Asking rent statistics show what landlords request before negotiation.",
-    "surfaceTitle": "What counts as living area?"
+    "surfaceTitle": "What counts as living area?",
+    "step1Maison": "For houses, the Housing Observatory publishes asking prices per municipality every quarter, based on listings from the previous twelve months.",
+    "step4Maison": "Asking prices are what sellers ask when they list a property, before any negotiation. They are not the prices actually paid."
   },
   "coach": {
-    "start": "Hello, I’m Jason. A few questions, and I’ll give you a price range.",
+    "start": "Hello, I’m Jason. A few questions, your contact details, then your price range.",
     "step2": "A rough floor area is fine to start with.",
-    "step3": "Not sure about an item? Pick “?” and we’ll go through it together.",
+    "step3": "Not sure about an item? Pick “Don’t know” and we’ll go through it together.",
     "step4": "Garage, cellar, terrace: the little extras count towards the price too.",
     "step5": "Knowing your plans helps me call you back at the right time.",
     "step6": "I’ll only use your number to talk about your property. Promise.",
@@ -448,7 +454,7 @@
     "energieGood": "Rating {c}: a real plus these days.",
     "energieBad": "Rating {c}, noted. Renovation work could make a difference.",
     "energieUnknown": "No energy certificate to hand? I’ll carry on without it.",
-    "allGood": "I’ve set everything to “Good”. Change anything that doesn’t fit.",
+    "allGood": "I’ve set “Good” wherever nothing was chosen. Change anything that doesn’t fit.",
     "bad": "Thanks, that’s useful to know now.",
     "garage": "A garage? Great, that counts towards the price.",
     "jardin": "A private garden? Lovely, I’ll take that into account.",

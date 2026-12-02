@@ -1,7 +1,8 @@
 import './fonts.css';
 import './styles.css';
 
-import config from '../config.json';
+// Imports nommés : seules ces valeurs partent dans le JS du navigateur (pas la note interne « _note » ni les réglages serveur)
+import { agent, analysis, certificationUrl, contactUrl as contactUrls, phone, privacyUrl as privacyUrls, publicEmail, quickCommunes } from '../config.json';
 import { deCanton, loadLang, LOCALES, pickLang, translator } from './i18n';
 import { COMMUNES } from './shared/communes';
 import { MAISON_TYPES, POSTES_APPARTEMENT, POSTES_MAISON, type AddressDetails, type PropertyType, type PublicResult } from './shared/types';
@@ -56,8 +57,9 @@ function track(e: string) {
     keepalive: true,
   }).catch(() => {});
 }
-const contactUrl = config.contactUrl[lang];
-const privacyUrl = config.privacyUrl[lang];
+const config = { agent, analysis, certificationUrl, phone, publicEmail, quickCommunes };
+const contactUrl = contactUrls[lang];
+const privacyUrl = privacyUrls[lang];
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 document.documentElement.lang = lang;
@@ -303,7 +305,7 @@ function render(focus = true) {
       </div>
       ${coachHtml()}
       ${summary}
-      ${renderStep(s, { t, lang, v: state.values, e: state.errors, privacyUrl, quickCommunes: config.quickCommunes, geo: geoNotes(), adPlatforms })}
+      ${renderStep(s, { t, lang, v: state.values, e: state.errors, privacyUrl, quickCommunes: config.quickCommunes, geo: geoNotes(), adPlatforms, phone: config.phone })}
     </div>
     <div class="actions">
       ${
@@ -315,7 +317,7 @@ function render(focus = true) {
       ${s > 1 ? `<button type="button" class="btn btn-ghost" data-action="back" ${state.sending ? 'disabled' : ''}>${icon('fleche')}<span>${esc(t('nav.back'))}</span></button>` : ''}
     </div>
   </form>
-  ${renderFact(s === 2 ? 'energie' : `step${s}`, t)}
+  ${stepFact()}
   </div>
 </div>`;
 
@@ -338,6 +340,13 @@ function render(focus = true) {
   after(focus);
 }
 
+/** Repère « Le saviez-vous ? » sous l'étape ; étapes 1 et 4 : texte propre aux maisons */
+function stepFact(): string {
+  const s = state.step;
+  if (s === 2) return renderFact('energie', t);
+  return renderFact(state.values.type === 'maison' && (s === 1 || s === 4) ? `step${s}Maison` : `step${s}`, t);
+}
+
 /** Valeurs visuelles posées en JS (la politique de sécurité interdit les styles en ligne) */
 function hydrate() {
   app.querySelectorAll<HTMLElement>('[data-pos]').forEach((el) => {
@@ -349,7 +358,7 @@ function hydrate() {
 }
 
 function paintRange(r: HTMLInputElement) {
-  const p = ((Number(r.value) - Number(r.min)) / (Number(r.max) - Number(r.min))) * 100;
+  const p = r.classList.contains('is-empty') ? 0 : ((Number(r.value) - Number(r.min)) / (Number(r.max) - Number(r.min))) * 100;
   r.style.setProperty('--p', `${p}%`);
 }
 
@@ -500,7 +509,9 @@ function onInput(e: Event) {
     state.values[name] = el.value;
     const num = app.querySelector<HTMLInputElement>(`#${name}`);
     if (num) num.value = el.value;
+    el.classList.remove('is-empty');
     paintRange(el);
+    if (name === 'terrain') aresHint();
     checkOne(name, false);
     return;
   }
@@ -513,14 +524,9 @@ function onInput(e: Event) {
 
   // Curseur lié à un champ numérique
   const range = app.querySelector<HTMLInputElement>(`input[type="range"][data-sync="${el.name}"]`);
-  if (range && el !== range) {
-    const n = Number(String(el.value).replace(',', '.'));
-    if (Number.isFinite(n)) {
-      range.value = String(n);
-      paintRange(range);
-    }
-  }
+  if (range && el !== range) syncRange(range, el.value);
   if (el.name === 'terrain') aresHint();
+  if (el.name === 'type' && state.step === 1) app.querySelector('.step-fact')?.replaceWith(...htmlNodes(stepFact()));
   // Adresse retapée à la main : les données de l'ancienne adresse ne s'appliquent plus
   if (el.name === 'rue' && geo && geo.label !== el.value) {
     geo = null;
@@ -535,6 +541,25 @@ function onInput(e: Event) {
   const immediate = e.type === 'change' && (el.type === 'radio' || el.type === 'checkbox' || el instanceof HTMLSelectElement);
   checkOne(el.name, immediate && el.value !== '');
 }
+
+/** Curseur aligné sur le champ numérique ; champ vide = curseur neutre */
+function syncRange(range: HTMLInputElement, value: string) {
+  const s = String(value).trim().replace(/\s/g, '').replace(',', '.');
+  const n = Number(s);
+  const empty = s === '' || !Number.isFinite(n);
+  range.classList.toggle('is-empty', empty);
+  if (!empty) range.value = String(n);
+  paintRange(range);
+}
+
+function htmlNodes(html: string): Node[] {
+  const tpl = document.createElement('template');
+  tpl.innerHTML = html;
+  return [...tpl.content.childNodes];
+}
+
+/** Postes remplis par « Tout mettre sur Bon » (pour « Annuler ») */
+let filled: string[] = [];
 
 app.addEventListener('click', (e) => {
   const target = e.target as HTMLElement;
@@ -566,13 +591,33 @@ app.addEventListener('click', (e) => {
 
   const fill = target.closest<HTMLButtonElement>('[data-fill-all]');
   if (fill) {
+    // Seulement les postes encore vides : une note déjà choisie n'est jamais écrasée
     const val = fill.dataset.fillAll!;
+    filled = [];
     app.querySelectorAll<HTMLInputElement>(`input[type="radio"][name^="poste_"][value="${val}"]`).forEach((r) => {
+      if (String(state.values[r.name] ?? '') !== '') return;
       r.checked = true;
       state.values[r.name] = val;
+      filled.push(r.name);
       clearError(r.name);
     });
-    coachSay('coach.allGood');
+    const undo = app.querySelector<HTMLButtonElement>('[data-action="undo-fill"]');
+    if (undo) undo.hidden = !filled.length;
+    if (filled.length) coachSay('coach.allGood');
+    return;
+  }
+
+  const aresUse = target.closest<HTMLButtonElement>('[data-ares-m2]');
+  if (aresUse) {
+    const v = aresUse.dataset.aresM2!;
+    state.values.terrain = v;
+    const input = app.querySelector<HTMLInputElement>('#terrain');
+    if (input) input.value = v;
+    const range = app.querySelector<HTMLInputElement>('input[type="range"][data-sync="terrain"]');
+    if (range) syncRange(range, v);
+    aresHint();
+    checkOne('terrain', false);
+    input?.focus();
     return;
   }
 
@@ -596,6 +641,15 @@ app.addEventListener('click', (e) => {
     state.returnTo = null;
     state.direction = 'next';
     return render();
+  } else if (action === 'undo-fill') {
+    for (const name of filled) {
+      if (state.values[name] !== 'bon') continue; // changé à la main depuis : on garde
+      delete state.values[name];
+      app.querySelectorAll<HTMLInputElement>(`input[name="${name}"]`).forEach((r) => (r.checked = false));
+    }
+    filled = [];
+    target.closest<HTMLButtonElement>('button')!.hidden = true;
+    coachDefault();
   } else if (action === 'reload') {
     location.reload();
   } else if (action === 'fix-email') {
@@ -758,9 +812,18 @@ function emailSuggest(value: string) {
 function aresHint() {
   const field = app.querySelector('[data-field="terrain"]');
   if (!field) return;
-  field.querySelector('.ares-hint')?.remove();
   const n = Number(String(state.values.terrain ?? '').replace(',', '.'));
-  if (n > 0 && n < 50) field.insertAdjacentHTML('beforeend', `<p class="suggest ares-hint">${esc(t('fields.terrainAres', { a: String(state.values.terrain), m2: String(Math.round(n * 100)) }))}</p>`);
+  const m2 = n > 0 && n < 50 ? String(Math.round(n * 100)) : '';
+  const current = field.querySelector('.ares-hint');
+  // Même hint déjà affiché : on le garde (le « change » au blur le recréerait sous le doigt, et le clic serait perdu)
+  if (current && m2 && current.querySelector<HTMLElement>('[data-ares-m2]')?.dataset.aresM2 === m2) return;
+  current?.remove();
+  if (m2) {
+    field.insertAdjacentHTML(
+      'beforeend',
+      `<p class="suggest ares-hint">${esc(t('fields.terrainAres', { a: String(state.values.terrain), m2 }))} <button type="button" class="link-btn" data-ares-m2="${m2}">${esc(t('fields.terrainAresUse', { m2 }))}</button></p>`,
+    );
+  }
   sendHeight();
 }
 
