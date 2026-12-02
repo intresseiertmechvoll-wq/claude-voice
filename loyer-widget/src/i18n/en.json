@@ -165,6 +165,8 @@
     "message": "Message",
     "rgpd": "I agree that ImmoBuild Kohn may use this information to contact me about my property, as explained in the {link}.",
     "rgpdLink": "privacy policy",
+    "demandeInfo": "By requesting your estimate, you send us these contact details. ImmoBuild Kohn uses them to reply to this request, as explained in the {link}.",
+    "rappel": "Optional: I also agree that ImmoBuild Kohn may present its property management offer to me.",
     "honeypot": "Do not fill in this field"
   },
   "errors": {

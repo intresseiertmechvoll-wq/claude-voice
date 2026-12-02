@@ -65,6 +65,14 @@ export function leadSubject(s: Submission): string {
 
 type Section = { title: string; rows: [string, string][] };
 
+/** Ce que le visiteur a accepté à l'étape 4 (voir src/shared/consentement.ts) */
+export function accordTexte(a: Submission['contact']['accord']): string {
+  if (a.base === 'case') return 'case cochée : accepte d’être recontacté au sujet de son bien';
+  return a.offreGestion
+    ? 'demande d’estimation + accepte de recevoir une offre de gestion locative'
+    : 'demande d’estimation seulement : répondre à sa demande, pas d’offre commerciale non demandée';
+}
+
 export function leadSections(s: Submission, e: Estimate, date: Date): Section[] {
   const a = s.answers;
   const c = s.contact;
@@ -87,6 +95,7 @@ export function leadSections(s: Submission, e: Estimate, date: Date): Section[] 
         })(),
         ...(s.essai > 1 ? ([['⚠️ Doublon', `${s.essai}e estimation envoyée par ce visiteur depuis la même page (variante ou retour en arrière) : un seul rappel suffit`]] as [string, string][]) : []),
         ['Langue', L.lang[s.lang]],
+        ['Accord', accordTexte(c.accord)],
         ...(c.message ? ([['Message', c.message]] as [string, string][]) : []),
       ],
     },

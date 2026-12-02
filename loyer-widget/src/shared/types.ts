@@ -42,6 +42,12 @@ export interface Contact {
   /** format international, ex. +352621123456 */
   telephone: string;
   message: string;
+  /**
+   * Accord donné à l'étape 4 (voir src/shared/consentement.ts).
+   * base "case" : case obligatoire cochée ; base "demande" : demande d'estimation, et offreGestion
+   * = la case facultative « offre de gestion locative » a été cochée.
+   */
+  accord: { base: 'case' | 'demande'; offreGestion: boolean };
 }
 
 export interface Submission {

@@ -6,6 +6,7 @@ import { deCanton, loadLang, pickLang, translator } from './i18n';
 import { COMMUNES } from './shared/communes';
 import type { PublicResult } from './shared/types';
 import { checkFields, stepFields, TOTAL_STEPS, type Errors } from './shared/validation';
+import { MODE_CONSENTEMENT } from './shared/consentement';
 import { resolveCommune, setupCombobox } from './ui/combobox';
 import { esc } from './ui/html';
 import { icon } from './ui/icons';
@@ -34,7 +35,7 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matc
 document.documentElement.lang = lang;
 document.title = t('meta.title');
 
-const DEFAULTS: Values = { garages: '0', parkings: '0', indicatif: '+352', rgpd: false };
+const DEFAULTS: Values = { garages: '0', parkings: '0', indicatif: '+352', rgpd: false, rappel: false };
 const CONTACT_KEYS = ['prenom', 'nom', 'email', 'indicatif', 'numero'];
 
 const state: {
@@ -191,7 +192,7 @@ function render(focus = true) {
       </div>
       ${coachHtml()}
       ${summary}
-      ${renderStep(s, { t, lang, v: state.values, e: state.errors, privacyUrl, quickCommunes: config.quickCommunes, copieVisiteur: config.copieVisiteur === true, turnstile: TURNSTILE !== '' })}
+      ${renderStep(s, { t, lang, v: state.values, e: state.errors, privacyUrl, quickCommunes: config.quickCommunes, copieVisiteur: config.copieVisiteur === true, consentement: MODE_CONSENTEMENT, turnstile: TURNSTILE !== '' })}
     </div>
     <div class="actions">
       ${
