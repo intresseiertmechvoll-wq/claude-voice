@@ -128,7 +128,12 @@ export function extraireWortimmo(html: string, page = 1): PagePortail {
     vus.add(a[1]);
     const titre = texte(a[2]);
     const prix = /price-property-box-8">([\s\S]*?)<\/div>/.exec(f);
-    const loyer = prix && /€/.test(prix[1]) ? entier(texte(prix[1])) : null;
+    // Prix baissé : « <span class="ad-price-old">1 650 000 €</span><span class="ad-price-current">3 800 €<span class="ad-price-percent">-99,8%</span></span> »
+    // → on garde seulement le prix actuel (vu le 07/12/2026 ; sinon l'ancien prix et le pourcentage se collaient au loyer).
+    const prixActuel = prix
+      ? (/ad-price-current">([\s\S]*?)(?:<span class="ad-price-percent"|<\/span>)/.exec(prix[1])?.[1] ?? prix[1])
+      : null;
+    const loyer = prixActuel && /€/.test(prixActuel) ? entier(texte(prixActuel)) : null;
     if (loyer === null) continue; // « Prix sur demande »
     const surface = /serp-ads-d-i">\s*([\d.,\s]+)\s*m<sup>2/.exec(f);
     const chambres = /(\d+)\s*chambre/i.exec(titre);

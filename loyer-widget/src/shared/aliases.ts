@@ -47,6 +47,7 @@ export const ALIASES: Record<string, string> = {
   Belval: 'Esch-sur-Alzette', Bergem: 'Mondercange',
   'Bettange-sur-Mess': 'Dippach', Oberanven: 'Niederanven', Syren: 'Weiler-la-Tour', Koedange: 'Fischbach',
   Hoesdorf: 'Reisdorf', 'Wallendorf-Pont': 'Reisdorf', Septfontaines: 'Habscht',
+  Everlange: 'Useldange', Holtz: 'Rambrouch', Mompach: 'Rosport-Mompach', Tarchamps: 'Lac de la Haute-Sûre', 'Lac de la Haute Sûre': 'Lac de la Haute-Sûre',
   // Est et nord
   'Bad Mondorf': 'Mondorf-les-Bains', Mondorf: 'Mondorf-les-Bains', Munneref: 'Mondorf-les-Bains', Remerschen: 'Schengen',
   Réimech: 'Remich', Gréiwemaacher: 'Grevenmacher', Iechternach: 'Echternach',

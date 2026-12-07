@@ -73,6 +73,15 @@ describe('atHome : lecture des données de la page', () => {
   });
 });
 
+describe('wortimmo : prix baissé', () => {
+  it('garde le prix actuel, pas l’ancien prix barré ni le pourcentage (cas réel du 07/12/2026)', () => {
+    const baisse =
+      '<span class="ad-price-stack"><span class="ad-price-old">1 650 000 €</span><span class="ad-price-current">3 800 €<span class="ad-price-percent">-99,8%</span></span></span>';
+    const p = extraireWortimmo(wortimmo([fiche(435383, 'Maison 5 chambre(s) à louer à Mondorf-les-Bains', baisse, '165', 'est')], false));
+    expect(p.annonces[0]).toMatchObject({ loyer: 3800, surface: 165, chambres: 5, localite: 'Mondorf-les-Bains' });
+  });
+});
+
 const fiche = (id: number, titre: string, prix: string, surface: string | null, region = 'sud', slug = 'maison') =>
   `<div class="hidden-xs clearfix show" id="obj_${id}_content"></div><p class="serp-agency-title">AGENCE A NE PAS LIRE</p>` +
   `<h2><a href="https://www.wortimmo.lu/fr/location-${slug}-${region}-x-id_${id}" data-search-page="1" class="js-ad-click">${titre}</a></h2>` +
